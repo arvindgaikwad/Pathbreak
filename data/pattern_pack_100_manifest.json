@@ -266,7 +266,7 @@
       "gallery": "Living World",
       "difficulty": "Easy",
       "pieces": 5,
-      "openings": 5,
+      "openings": 3,
       "cells": 16,
       "structural_score": 5.89
     },
@@ -278,7 +278,7 @@
       "gallery": "Creature Gallery",
       "difficulty": "Hard",
       "pieces": 13,
-      "openings": 9,
+      "openings": 5,
       "cells": 49,
       "structural_score": 15.72
     },
@@ -290,7 +290,7 @@
       "gallery": "Creature Gallery",
       "difficulty": "Easy",
       "pieces": 5,
-      "openings": 5,
+      "openings": 2,
       "cells": 21,
       "structural_score": 6.17
     },
@@ -302,7 +302,7 @@
       "gallery": "Creature Gallery",
       "difficulty": "Normal",
       "pieces": 9,
-      "openings": 7,
+      "openings": 4,
       "cells": 25,
       "structural_score": 10.39
     },
@@ -314,7 +314,7 @@
       "gallery": "Creature Gallery",
       "difficulty": "Normal",
       "pieces": 10,
-      "openings": 6,
+      "openings": 3,
       "cells": 27,
       "structural_score": 11.5
     },
@@ -326,7 +326,7 @@
       "gallery": "Creature Gallery",
       "difficulty": "Normal",
       "pieces": 9,
-      "openings": 6,
+      "openings": 3,
       "cells": 30,
       "structural_score": 10.67
     },
@@ -338,7 +338,7 @@
       "gallery": "Creature Gallery",
       "difficulty": "Normal",
       "pieces": 8,
-      "openings": 6,
+      "openings": 5,
       "cells": 30,
       "structural_score": 9.67
     },
@@ -350,7 +350,7 @@
       "gallery": "Creature Gallery",
       "difficulty": "Hard",
       "pieces": 11,
-      "openings": 7,
+      "openings": 3,
       "cells": 39,
       "structural_score": 13.17
     },
@@ -362,7 +362,7 @@
       "gallery": "Creature Gallery",
       "difficulty": "Normal",
       "pieces": 7,
-      "openings": 5,
+      "openings": 3,
       "cells": 28,
       "structural_score": 8.56
     },
@@ -374,7 +374,7 @@
       "gallery": "Creature Gallery",
       "difficulty": "Normal",
       "pieces": 7,
-      "openings": 4,
+      "openings": 2,
       "cells": 23,
       "structural_score": 8.28
     },
