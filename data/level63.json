@@ -117,16 +117,16 @@
       "cells": [
         [
           7,
-          3
+          2
         ],
         [
           7,
-          2
+          3
         ]
       ],
       "direction": [
         0,
-        -1
+        1
       ],
       "head_endpoint": "end"
     },

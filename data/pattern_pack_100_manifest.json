@@ -626,7 +626,7 @@
       "gallery": "Objects & Adventure",
       "difficulty": "Normal",
       "pieces": 8,
-      "openings": 4,
+      "openings": 2,
       "cells": 26,
       "structural_score": 9.44
     },
@@ -638,7 +638,7 @@
       "gallery": "Objects & Adventure",
       "difficulty": "Normal",
       "pieces": 7,
-      "openings": 5,
+      "openings": 3,
       "cells": 25,
       "structural_score": 8.39
     },
@@ -650,7 +650,7 @@
       "gallery": "Objects & Adventure",
       "difficulty": "Easy",
       "pieces": 6,
-      "openings": 4,
+      "openings": 3,
       "cells": 21,
       "structural_score": 7.17
     },
@@ -662,7 +662,7 @@
       "gallery": "Objects & Adventure",
       "difficulty": "Easy",
       "pieces": 6,
-      "openings": 4,
+      "openings": 2,
       "cells": 20,
       "structural_score": 7.11
     },
@@ -686,7 +686,7 @@
       "gallery": "Objects & Adventure",
       "difficulty": "Hard",
       "pieces": 12,
-      "openings": 6,
+      "openings": 2,
       "cells": 37,
       "structural_score": 14.06
     },
@@ -710,7 +710,7 @@
       "gallery": "Objects & Adventure",
       "difficulty": "Easy",
       "pieces": 6,
-      "openings": 4,
+      "openings": 2,
       "cells": 17,
       "structural_score": 6.94
     },
@@ -722,7 +722,7 @@
       "gallery": "Objects & Adventure",
       "difficulty": "Hard",
       "pieces": 11,
-      "openings": 5,
+      "openings": 1,
       "cells": 36,
       "structural_score": 13
     },
