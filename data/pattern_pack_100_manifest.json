@@ -146,7 +146,7 @@
       "gallery": "Living World",
       "difficulty": "Normal",
       "pieces": 6,
-      "openings": 3,
+      "openings": 2,
       "cells": 18,
       "structural_score": 8.5
     },
@@ -158,7 +158,7 @@
       "gallery": "Living World",
       "difficulty": "Normal",
       "pieces": 9,
-      "openings": 7,
+      "openings": 3,
       "cells": 31,
       "structural_score": 10.72
     },
@@ -206,7 +206,7 @@
       "gallery": "Living World",
       "difficulty": "Hard",
       "pieces": 15,
-      "openings": 8,
+      "openings": 4,
       "cells": 42,
       "structural_score": 17.33
     },
@@ -218,7 +218,7 @@
       "gallery": "Living World",
       "difficulty": "Easy",
       "pieces": 4,
-      "openings": 4,
+      "openings": 3,
       "cells": 20,
       "structural_score": 5.11
     },
@@ -242,7 +242,7 @@
       "gallery": "Living World",
       "difficulty": "Normal",
       "pieces": 10,
-      "openings": 10,
+      "openings": 5,
       "cells": 33,
       "structural_score": 11.83
     },
@@ -254,7 +254,7 @@
       "gallery": "Living World",
       "difficulty": "Easy",
       "pieces": 6,
-      "openings": 5,
+      "openings": 3,
       "cells": 18,
       "structural_score": 7
     },
