@@ -386,7 +386,7 @@
       "gallery": "Creature Gallery",
       "difficulty": "Easy",
       "pieces": 6,
-      "openings": 6,
+      "openings": 4,
       "cells": 15,
       "structural_score": 6.83
     },
@@ -410,7 +410,7 @@
       "gallery": "Creature Gallery",
       "difficulty": "Hard",
       "pieces": 10,
-      "openings": 4,
+      "openings": 3,
       "cells": 36,
       "structural_score": 12
     },
@@ -422,7 +422,7 @@
       "gallery": "Creature Gallery",
       "difficulty": "Normal",
       "pieces": 7,
-      "openings": 7,
+      "openings": 4,
       "cells": 21,
       "structural_score": 8.17
     },
@@ -434,7 +434,7 @@
       "gallery": "Creature Gallery",
       "difficulty": "Hard",
       "pieces": 11,
-      "openings": 8,
+      "openings": 5,
       "cells": 34,
       "structural_score": 12.89
     },
@@ -458,7 +458,7 @@
       "gallery": "Creature Gallery",
       "difficulty": "Normal",
       "pieces": 8,
-      "openings": 6,
+      "openings": 2,
       "cells": 32,
       "structural_score": 9.78
     },
@@ -494,7 +494,7 @@
       "gallery": "Creature Gallery",
       "difficulty": "Hard",
       "pieces": 12,
-      "openings": 9,
+      "openings": 5,
       "cells": 39,
       "structural_score": 14.17
     },
