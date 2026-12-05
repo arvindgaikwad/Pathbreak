@@ -2,6 +2,7 @@ class_name LevelCatalog
 extends RefCounted
 
 const MAX_SCAN_LEVELS := 1000
+const FOUNDATION_LEVEL_COUNT := 10
 
 static func get_total_levels() -> int:
 	var total := 0
@@ -20,4 +21,4 @@ static func level_exists(level_number: int) -> bool:
 	)
 
 static func get_pattern_level_count() -> int:
-	return maxi(get_total_levels() - 10, 0)
+	return maxi(get_total_levels() - FOUNDATION_LEVEL_COUNT, 0)
