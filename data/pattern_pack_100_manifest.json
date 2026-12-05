@@ -50,7 +50,7 @@
       "gallery": "Living World",
       "difficulty": "Hard",
       "pieces": 11,
-      "openings": 8,
+      "openings": 4,
       "cells": 34,
       "structural_score": 12.89
     },
@@ -121,8 +121,8 @@
       "category": "Nature",
       "gallery": "Living World",
       "difficulty": "Normal",
-      "pieces": 10,
-      "openings": 7,
+      "pieces": 11,
+      "openings": 2,
       "cells": 34,
       "structural_score": 11.89
     },
@@ -182,7 +182,7 @@
       "gallery": "Living World",
       "difficulty": "Easy",
       "pieces": 4,
-      "openings": 4,
+      "openings": 3,
       "cells": 14,
       "structural_score": 4.78
     },
@@ -217,7 +217,7 @@
       "category": "Nature",
       "gallery": "Living World",
       "difficulty": "Easy",
-      "pieces": 4,
+      "pieces": 6,
       "openings": 3,
       "cells": 20,
       "structural_score": 5.11
@@ -445,7 +445,7 @@
       "category": "Animals",
       "gallery": "Creature Gallery",
       "difficulty": "Easy",
-      "pieces": 5,
+      "pieces": 7,
       "openings": 4,
       "cells": 17,
       "structural_score": 5.94
@@ -613,8 +613,8 @@
       "category": "Objects",
       "gallery": "Objects & Adventure",
       "difficulty": "Easy",
-      "pieces": 5,
-      "openings": 5,
+      "pieces": 4,
+      "openings": 2,
       "cells": 13,
       "structural_score": 5.72
     },
@@ -733,8 +733,8 @@
       "category": "Objects",
       "gallery": "Objects & Adventure",
       "difficulty": "Normal",
-      "pieces": 7,
-      "openings": 6,
+      "pieces": 8,
+      "openings": 3,
       "cells": 21,
       "structural_score": 8.17
     },
@@ -829,8 +829,8 @@
       "category": "Everyday",
       "gallery": "Everyday Signals",
       "difficulty": "Normal",
-      "pieces": 9,
-      "openings": 9,
+      "pieces": 11,
+      "openings": 2,
       "cells": 33,
       "structural_score": 10.83
     },
