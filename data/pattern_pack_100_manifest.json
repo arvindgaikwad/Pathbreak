@@ -16,7 +16,6 @@
     "Everyday Signals",
     "Symbol Lab"
   ],
-  "difficulty_note": "Difficulty labels are provisional structural bands and must be calibrated with human playtests.",
   "levels": [
     {
       "level": 11,
@@ -27,8 +26,7 @@
       "difficulty": "Easy",
       "pieces": 4,
       "openings": 2,
-      "cells": 13,
-      "structural_score": 7.72
+      "cells": 13
     },
     {
       "level": 12,
@@ -39,8 +37,7 @@
       "difficulty": "Easy",
       "pieces": 6,
       "openings": 3,
-      "cells": 21,
-      "structural_score": 7.17
+      "cells": 21
     },
     {
       "level": 13,
@@ -51,8 +48,7 @@
       "difficulty": "Hard",
       "pieces": 11,
       "openings": 4,
-      "cells": 34,
-      "structural_score": 12.89
+      "cells": 34
     },
     {
       "level": 14,
@@ -63,8 +59,7 @@
       "difficulty": "Normal",
       "pieces": 9,
       "openings": 3,
-      "cells": 34,
-      "structural_score": 10.89
+      "cells": 34
     },
     {
       "level": 15,
@@ -75,8 +70,7 @@
       "difficulty": "Easy",
       "pieces": 6,
       "openings": 2,
-      "cells": 22,
-      "structural_score": 7.22
+      "cells": 22
     },
     {
       "level": 16,
@@ -87,8 +81,7 @@
       "difficulty": "Normal",
       "pieces": 7,
       "openings": 2,
-      "cells": 22,
-      "structural_score": 8.22
+      "cells": 22
     },
     {
       "level": 17,
@@ -99,8 +92,7 @@
       "difficulty": "Easy",
       "pieces": 5,
       "openings": 1,
-      "cells": 21,
-      "structural_score": 6.17
+      "cells": 21
     },
     {
       "level": 18,
@@ -111,8 +103,7 @@
       "difficulty": "Hard",
       "pieces": 10,
       "openings": 5,
-      "cells": 36,
-      "structural_score": 12
+      "cells": 36
     },
     {
       "level": 19,
@@ -123,8 +114,7 @@
       "difficulty": "Normal",
       "pieces": 11,
       "openings": 2,
-      "cells": 34,
-      "structural_score": 11.89
+      "cells": 34
     },
     {
       "level": 20,
@@ -135,8 +125,7 @@
       "difficulty": "Normal",
       "pieces": 10,
       "openings": 4,
-      "cells": 34,
-      "structural_score": 11.89
+      "cells": 34
     },
     {
       "level": 21,
@@ -147,8 +136,7 @@
       "difficulty": "Normal",
       "pieces": 6,
       "openings": 2,
-      "cells": 18,
-      "structural_score": 8.5
+      "cells": 18
     },
     {
       "level": 22,
@@ -159,8 +147,7 @@
       "difficulty": "Normal",
       "pieces": 9,
       "openings": 3,
-      "cells": 31,
-      "structural_score": 10.72
+      "cells": 31
     },
     {
       "level": 23,
@@ -171,8 +158,7 @@
       "difficulty": "Hard",
       "pieces": 19,
       "openings": 4,
-      "cells": 49,
-      "structural_score": 21.72
+      "cells": 49
     },
     {
       "level": 24,
@@ -183,8 +169,7 @@
       "difficulty": "Easy",
       "pieces": 10,
       "openings": 3,
-      "cells": 33,
-      "structural_score": 4.78
+      "cells": 33
     },
     {
       "level": 25,
@@ -195,8 +180,7 @@
       "difficulty": "Hard",
       "pieces": 12,
       "openings": 3,
-      "cells": 36,
-      "structural_score": 12
+      "cells": 36
     },
     {
       "level": 26,
@@ -207,8 +191,7 @@
       "difficulty": "Hard",
       "pieces": 15,
       "openings": 4,
-      "cells": 42,
-      "structural_score": 17.33
+      "cells": 42
     },
     {
       "level": 27,
@@ -219,8 +202,7 @@
       "difficulty": "Easy",
       "pieces": 6,
       "openings": 3,
-      "cells": 20,
-      "structural_score": 5.11
+      "cells": 20
     },
     {
       "level": 28,
@@ -231,8 +213,7 @@
       "difficulty": "Easy",
       "pieces": 8,
       "openings": 3,
-      "cells": 30,
-      "structural_score": 4.72
+      "cells": 30
     },
     {
       "level": 29,
@@ -243,8 +224,7 @@
       "difficulty": "Normal",
       "pieces": 10,
       "openings": 5,
-      "cells": 33,
-      "structural_score": 11.83
+      "cells": 33
     },
     {
       "level": 30,
@@ -255,8 +235,7 @@
       "difficulty": "Easy",
       "pieces": 6,
       "openings": 3,
-      "cells": 18,
-      "structural_score": 7
+      "cells": 18
     },
     {
       "level": 31,
@@ -267,8 +246,7 @@
       "difficulty": "Easy",
       "pieces": 5,
       "openings": 3,
-      "cells": 16,
-      "structural_score": 5.89
+      "cells": 16
     },
     {
       "level": 32,
@@ -279,8 +257,7 @@
       "difficulty": "Hard",
       "pieces": 13,
       "openings": 5,
-      "cells": 49,
-      "structural_score": 15.72
+      "cells": 49
     },
     {
       "level": 33,
@@ -291,8 +268,7 @@
       "difficulty": "Easy",
       "pieces": 5,
       "openings": 2,
-      "cells": 21,
-      "structural_score": 6.17
+      "cells": 21
     },
     {
       "level": 34,
@@ -303,8 +279,7 @@
       "difficulty": "Normal",
       "pieces": 9,
       "openings": 4,
-      "cells": 25,
-      "structural_score": 10.39
+      "cells": 25
     },
     {
       "level": 35,
@@ -315,8 +290,7 @@
       "difficulty": "Normal",
       "pieces": 10,
       "openings": 3,
-      "cells": 27,
-      "structural_score": 11.5
+      "cells": 27
     },
     {
       "level": 36,
@@ -327,8 +301,7 @@
       "difficulty": "Normal",
       "pieces": 9,
       "openings": 3,
-      "cells": 30,
-      "structural_score": 10.67
+      "cells": 30
     },
     {
       "level": 37,
@@ -339,8 +312,7 @@
       "difficulty": "Normal",
       "pieces": 10,
       "openings": 4,
-      "cells": 30,
-      "structural_score": 9.67
+      "cells": 30
     },
     {
       "level": 38,
@@ -351,8 +323,7 @@
       "difficulty": "Hard",
       "pieces": 11,
       "openings": 3,
-      "cells": 39,
-      "structural_score": 13.17
+      "cells": 39
     },
     {
       "level": 39,
@@ -363,8 +334,7 @@
       "difficulty": "Normal",
       "pieces": 7,
       "openings": 3,
-      "cells": 28,
-      "structural_score": 8.56
+      "cells": 28
     },
     {
       "level": 40,
@@ -375,8 +345,7 @@
       "difficulty": "Normal",
       "pieces": 7,
       "openings": 2,
-      "cells": 23,
-      "structural_score": 8.28
+      "cells": 23
     },
     {
       "level": 41,
@@ -387,8 +356,7 @@
       "difficulty": "Easy",
       "pieces": 11,
       "openings": 3,
-      "cells": 34,
-      "structural_score": 6.83
+      "cells": 34
     },
     {
       "level": 42,
@@ -399,8 +367,7 @@
       "difficulty": "Normal",
       "pieces": 8,
       "openings": 3,
-      "cells": 22,
-      "structural_score": 10.72
+      "cells": 22
     },
     {
       "level": 43,
@@ -411,8 +378,7 @@
       "difficulty": "Hard",
       "pieces": 10,
       "openings": 3,
-      "cells": 36,
-      "structural_score": 12
+      "cells": 36
     },
     {
       "level": 44,
@@ -423,8 +389,7 @@
       "difficulty": "Normal",
       "pieces": 7,
       "openings": 4,
-      "cells": 21,
-      "structural_score": 8.17
+      "cells": 21
     },
     {
       "level": 45,
@@ -435,8 +400,7 @@
       "difficulty": "Hard",
       "pieces": 11,
       "openings": 5,
-      "cells": 34,
-      "structural_score": 12.89
+      "cells": 34
     },
     {
       "level": 46,
@@ -447,8 +411,7 @@
       "difficulty": "Easy",
       "pieces": 7,
       "openings": 4,
-      "cells": 17,
-      "structural_score": 5.94
+      "cells": 17
     },
     {
       "level": 47,
@@ -459,8 +422,7 @@
       "difficulty": "Normal",
       "pieces": 8,
       "openings": 2,
-      "cells": 32,
-      "structural_score": 9.78
+      "cells": 32
     },
     {
       "level": 48,
@@ -471,8 +433,7 @@
       "difficulty": "Normal",
       "pieces": 11,
       "openings": 5,
-      "cells": 33,
-      "structural_score": 11.83
+      "cells": 33
     },
     {
       "level": 49,
@@ -483,8 +444,7 @@
       "difficulty": "Easy",
       "pieces": 6,
       "openings": 3,
-      "cells": 16,
-      "structural_score": 7.39
+      "cells": 16
     },
     {
       "level": 50,
@@ -495,8 +455,7 @@
       "difficulty": "Hard",
       "pieces": 12,
       "openings": 5,
-      "cells": 39,
-      "structural_score": 14.17
+      "cells": 39
     },
     {
       "level": 51,
@@ -507,8 +466,7 @@
       "difficulty": "Normal",
       "pieces": 10,
       "openings": 3,
-      "cells": 33,
-      "structural_score": 11.83
+      "cells": 33
     },
     {
       "level": 52,
@@ -519,8 +477,7 @@
       "difficulty": "Normal",
       "pieces": 6,
       "openings": 1,
-      "cells": 22,
-      "structural_score": 8.72
+      "cells": 22
     },
     {
       "level": 53,
@@ -531,8 +488,7 @@
       "difficulty": "Hard",
       "pieces": 13,
       "openings": 4,
-      "cells": 42,
-      "structural_score": 15.33
+      "cells": 42
     },
     {
       "level": 54,
@@ -543,8 +499,7 @@
       "difficulty": "Easy",
       "pieces": 8,
       "openings": 2,
-      "cells": 20,
-      "structural_score": 6.11
+      "cells": 20
     },
     {
       "level": 55,
@@ -555,8 +510,7 @@
       "difficulty": "Normal",
       "pieces": 7,
       "openings": 4,
-      "cells": 27,
-      "structural_score": 8.5
+      "cells": 27
     },
     {
       "level": 56,
@@ -567,8 +521,7 @@
       "difficulty": "Normal",
       "pieces": 8,
       "openings": 3,
-      "cells": 24,
-      "structural_score": 9.33
+      "cells": 24
     },
     {
       "level": 57,
@@ -579,8 +532,7 @@
       "difficulty": "Normal",
       "pieces": 7,
       "openings": 1,
-      "cells": 22,
-      "structural_score": 9.72
+      "cells": 22
     },
     {
       "level": 58,
@@ -591,8 +543,7 @@
       "difficulty": "Normal",
       "pieces": 8,
       "openings": 4,
-      "cells": 24,
-      "structural_score": 9.33
+      "cells": 24
     },
     {
       "level": 59,
@@ -603,8 +554,7 @@
       "difficulty": "Normal",
       "pieces": 6,
       "openings": 3,
-      "cells": 22,
-      "structural_score": 8.72
+      "cells": 22
     },
     {
       "level": 60,
@@ -615,8 +565,7 @@
       "difficulty": "Easy",
       "pieces": 4,
       "openings": 2,
-      "cells": 13,
-      "structural_score": 5.72
+      "cells": 13
     },
     {
       "level": 61,
@@ -627,8 +576,7 @@
       "difficulty": "Normal",
       "pieces": 8,
       "openings": 2,
-      "cells": 26,
-      "structural_score": 9.44
+      "cells": 26
     },
     {
       "level": 62,
@@ -639,8 +587,7 @@
       "difficulty": "Normal",
       "pieces": 7,
       "openings": 3,
-      "cells": 25,
-      "structural_score": 8.39
+      "cells": 25
     },
     {
       "level": 63,
@@ -651,8 +598,7 @@
       "difficulty": "Easy",
       "pieces": 6,
       "openings": 3,
-      "cells": 21,
-      "structural_score": 7.17
+      "cells": 21
     },
     {
       "level": 64,
@@ -663,8 +609,7 @@
       "difficulty": "Easy",
       "pieces": 6,
       "openings": 2,
-      "cells": 20,
-      "structural_score": 7.11
+      "cells": 20
     },
     {
       "level": 65,
@@ -675,8 +620,7 @@
       "difficulty": "Normal",
       "pieces": 7,
       "openings": 3,
-      "cells": 26,
-      "structural_score": 9.94
+      "cells": 26
     },
     {
       "level": 66,
@@ -687,8 +631,7 @@
       "difficulty": "Hard",
       "pieces": 12,
       "openings": 2,
-      "cells": 37,
-      "structural_score": 14.06
+      "cells": 37
     },
     {
       "level": 67,
@@ -699,8 +642,7 @@
       "difficulty": "Normal",
       "pieces": 12,
       "openings": 3,
-      "cells": 30,
-      "structural_score": 10.67
+      "cells": 30
     },
     {
       "level": 68,
@@ -711,8 +653,7 @@
       "difficulty": "Easy",
       "pieces": 6,
       "openings": 2,
-      "cells": 17,
-      "structural_score": 6.94
+      "cells": 17
     },
     {
       "level": 69,
@@ -723,8 +664,7 @@
       "difficulty": "Hard",
       "pieces": 11,
       "openings": 1,
-      "cells": 36,
-      "structural_score": 13
+      "cells": 36
     },
     {
       "level": 70,
@@ -735,8 +675,7 @@
       "difficulty": "Normal",
       "pieces": 8,
       "openings": 3,
-      "cells": 21,
-      "structural_score": 8.17
+      "cells": 21
     },
     {
       "level": 71,
@@ -747,8 +686,7 @@
       "difficulty": "Normal",
       "pieces": 6,
       "openings": 2,
-      "cells": 21,
-      "structural_score": 8.67
+      "cells": 21
     },
     {
       "level": 72,
@@ -759,8 +697,7 @@
       "difficulty": "Hard",
       "pieces": 10,
       "openings": 3,
-      "cells": 37,
-      "structural_score": 12.06
+      "cells": 37
     },
     {
       "level": 73,
@@ -771,8 +708,7 @@
       "difficulty": "Normal",
       "pieces": 9,
       "openings": 3,
-      "cells": 28,
-      "structural_score": 10.56
+      "cells": 28
     },
     {
       "level": 74,
@@ -783,8 +719,7 @@
       "difficulty": "Hard",
       "pieces": 8,
       "openings": 2,
-      "cells": 22,
-      "structural_score": 12.22
+      "cells": 22
     },
     {
       "level": 75,
@@ -795,8 +730,7 @@
       "difficulty": "Normal",
       "pieces": 7,
       "openings": 2,
-      "cells": 30,
-      "structural_score": 8.67
+      "cells": 30
     },
     {
       "level": 76,
@@ -807,8 +741,7 @@
       "difficulty": "Easy",
       "pieces": 6,
       "openings": 1,
-      "cells": 24,
-      "structural_score": 7.33
+      "cells": 24
     },
     {
       "level": 77,
@@ -819,8 +752,7 @@
       "difficulty": "Hard",
       "pieces": 18,
       "openings": 9,
-      "cells": 72,
-      "structural_score": 22
+      "cells": 72
     },
     {
       "level": 78,
@@ -831,8 +763,7 @@
       "difficulty": "Normal",
       "pieces": 11,
       "openings": 2,
-      "cells": 33,
-      "structural_score": 10.83
+      "cells": 33
     },
     {
       "level": 79,
@@ -843,8 +774,7 @@
       "difficulty": "Normal",
       "pieces": 9,
       "openings": 4,
-      "cells": 29,
-      "structural_score": 10.61
+      "cells": 29
     },
     {
       "level": 80,
@@ -855,8 +785,7 @@
       "difficulty": "Normal",
       "pieces": 4,
       "openings": 1,
-      "cells": 14,
-      "structural_score": 9.28
+      "cells": 14
     },
     {
       "level": 81,
@@ -867,8 +796,7 @@
       "difficulty": "Normal",
       "pieces": 9,
       "openings": 2,
-      "cells": 29,
-      "structural_score": 10.61
+      "cells": 29
     },
     {
       "level": 82,
@@ -879,8 +807,7 @@
       "difficulty": "Normal",
       "pieces": 8,
       "openings": 1,
-      "cells": 26,
-      "structural_score": 9.44
+      "cells": 26
     },
     {
       "level": 83,
@@ -891,8 +818,7 @@
       "difficulty": "Normal",
       "pieces": 8,
       "openings": 3,
-      "cells": 36,
-      "structural_score": 10
+      "cells": 36
     },
     {
       "level": 84,
@@ -903,8 +829,7 @@
       "difficulty": "Normal",
       "pieces": 10,
       "openings": 5,
-      "cells": 33,
-      "structural_score": 11.83
+      "cells": 33
     },
     {
       "level": 85,
@@ -915,8 +840,7 @@
       "difficulty": "Hard",
       "pieces": 10,
       "openings": 4,
-      "cells": 36,
-      "structural_score": 12
+      "cells": 36
     },
     {
       "level": 86,
@@ -927,8 +851,7 @@
       "difficulty": "Normal",
       "pieces": 7,
       "openings": 1,
-      "cells": 28,
-      "structural_score": 11.56
+      "cells": 28
     },
     {
       "level": 87,
@@ -939,8 +862,7 @@
       "difficulty": "Hard",
       "pieces": 11,
       "openings": 1,
-      "cells": 35,
-      "structural_score": 12.94
+      "cells": 35
     },
     {
       "level": 88,
@@ -951,8 +873,7 @@
       "difficulty": "Normal",
       "pieces": 7,
       "openings": 3,
-      "cells": 23,
-      "structural_score": 9.78
+      "cells": 23
     },
     {
       "level": 89,
@@ -963,8 +884,7 @@
       "difficulty": "Hard",
       "pieces": 14,
       "openings": 3,
-      "cells": 42,
-      "structural_score": 12.94
+      "cells": 42
     },
     {
       "level": 90,
@@ -975,8 +895,7 @@
       "difficulty": "Normal",
       "pieces": 7,
       "openings": 3,
-      "cells": 24,
-      "structural_score": 8.33
+      "cells": 24
     },
     {
       "level": 91,
@@ -987,8 +906,7 @@
       "difficulty": "Hard",
       "pieces": 10,
       "openings": 2,
-      "cells": 38,
-      "structural_score": 12.11
+      "cells": 38
     },
     {
       "level": 92,
@@ -999,8 +917,7 @@
       "difficulty": "Normal",
       "pieces": 7,
       "openings": 4,
-      "cells": 24,
-      "structural_score": 8.33
+      "cells": 24
     },
     {
       "level": 93,
@@ -1011,8 +928,7 @@
       "difficulty": "Easy",
       "pieces": 4,
       "openings": 2,
-      "cells": 17,
-      "structural_score": 7.94
+      "cells": 17
     },
     {
       "level": 94,
@@ -1023,8 +939,7 @@
       "difficulty": "Hard",
       "pieces": 11,
       "openings": 4,
-      "cells": 31,
-      "structural_score": 12.72
+      "cells": 31
     },
     {
       "level": 95,
@@ -1035,8 +950,7 @@
       "difficulty": "Normal",
       "pieces": 9,
       "openings": 2,
-      "cells": 31,
-      "structural_score": 10.72
+      "cells": 31
     },
     {
       "level": 96,
@@ -1047,8 +961,7 @@
       "difficulty": "Normal",
       "pieces": 8,
       "openings": 1,
-      "cells": 28,
-      "structural_score": 9.56
+      "cells": 28
     },
     {
       "level": 97,
@@ -1059,8 +972,7 @@
       "difficulty": "Hard",
       "pieces": 13,
       "openings": 4,
-      "cells": 50,
-      "structural_score": 15.78
+      "cells": 50
     },
     {
       "level": 98,
@@ -1071,8 +983,7 @@
       "difficulty": "Hard",
       "pieces": 12,
       "openings": 2,
-      "cells": 41,
-      "structural_score": 14.28
+      "cells": 41
     },
     {
       "level": 99,
@@ -1083,8 +994,7 @@
       "difficulty": "Easy",
       "pieces": 4,
       "openings": 1,
-      "cells": 15,
-      "structural_score": 4.83
+      "cells": 15
     },
     {
       "level": 100,
@@ -1095,8 +1005,7 @@
       "difficulty": "Easy",
       "pieces": 5,
       "openings": 2,
-      "cells": 20,
-      "structural_score": 6.11
+      "cells": 20
     },
     {
       "level": 101,
@@ -1107,8 +1016,7 @@
       "difficulty": "Normal",
       "pieces": 10,
       "openings": 5,
-      "cells": 32,
-      "structural_score": 11.78
+      "cells": 32
     },
     {
       "level": 102,
@@ -1119,8 +1027,7 @@
       "difficulty": "Normal",
       "pieces": 6,
       "openings": 3,
-      "cells": 19,
-      "structural_score": 8.56
+      "cells": 19
     },
     {
       "level": 103,
@@ -1131,8 +1038,7 @@
       "difficulty": "Normal",
       "pieces": 8,
       "openings": 4,
-      "cells": 24,
-      "structural_score": 9.33
+      "cells": 24
     },
     {
       "level": 104,
@@ -1143,8 +1049,7 @@
       "difficulty": "Hard",
       "pieces": 11,
       "openings": 5,
-      "cells": 37,
-      "structural_score": 13.06
+      "cells": 37
     },
     {
       "level": 105,
@@ -1155,8 +1060,7 @@
       "difficulty": "Normal",
       "pieces": 9,
       "openings": 3,
-      "cells": 24,
-      "structural_score": 10.33
+      "cells": 24
     },
     {
       "level": 106,
@@ -1167,8 +1071,7 @@
       "difficulty": "Normal",
       "pieces": 10,
       "openings": 1,
-      "cells": 32,
-      "structural_score": 11.78
+      "cells": 32
     },
     {
       "level": 107,
@@ -1179,8 +1082,7 @@
       "difficulty": "Easy",
       "pieces": 8,
       "openings": 4,
-      "cells": 18,
-      "structural_score": 7
+      "cells": 18
     },
     {
       "level": 108,
@@ -1191,8 +1093,7 @@
       "difficulty": "Easy",
       "pieces": 14,
       "openings": 4,
-      "cells": 44,
-      "structural_score": 5.11
+      "cells": 44
     },
     {
       "level": 109,
@@ -1203,8 +1104,7 @@
       "difficulty": "Easy",
       "pieces": 6,
       "openings": 3,
-      "cells": 20,
-      "structural_score": 7.11
+      "cells": 20
     },
     {
       "level": 110,
@@ -1215,8 +1115,12 @@
       "difficulty": "Hard",
       "pieces": 12,
       "openings": 5,
-      "cells": 33,
-      "structural_score": 12.83
+      "cells": 33
     }
-  ]
+  ],
+  "logic_gate": {
+    "rule": "At least one piece must be blocked at the start and no more than 60% of pieces may be immediately escapable.",
+    "source": "LevelQualityAnalyzer"
+  },
+  "difficulty_note": "Difficulty labels remain provisional until human playtests; no synthetic numeric difficulty score is authoritative."
 }
