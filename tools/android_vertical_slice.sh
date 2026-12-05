@@ -165,6 +165,7 @@ run_regression() {
   "$GODOT_BIN" --headless --path . --script tests/test_level_studio_analysis.gd
   "$GODOT_BIN" --headless --path . --script tests/test_level_studio_preview.gd
   "$GODOT_BIN" --headless --path . --script tests/test_pattern_pack_levels.gd
+  "$GODOT_BIN" --headless --path . --script tests/test_level_catalog.gd
 }
 
 export_apk() {
