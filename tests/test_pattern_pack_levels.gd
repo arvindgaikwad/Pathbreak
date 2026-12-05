@@ -86,6 +86,16 @@ func _validate_pattern_level(
 	if LevelSolver.get_initial_escapable_piece_ids(level).is_empty():
 		push_error("Level %d has no opening move." % level_number)
 		return false
+
+	var quality_report := LevelQualityAnalyzer.analyze(level)
+	if not bool(quality_report["passes_pattern_gate"]):
+		push_error(
+			"Level %d failed pattern logic gate: %s" % [
+				level_number,
+				LevelQualityAnalyzer.pattern_gate_error(level)
+			]
+		)
+		return false
 	var solution := LevelSolver.find_one_solution(level)
 	if solution.size() != level.pieces.size():
 		push_error("Level %d is not fully solver-clearable." % level_number)
