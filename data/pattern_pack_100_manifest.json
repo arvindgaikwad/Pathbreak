@@ -193,8 +193,8 @@
       "category": "Nature",
       "gallery": "Living World",
       "difficulty": "Hard",
-      "pieces": 10,
-      "openings": 6,
+      "pieces": 12,
+      "openings": 3,
       "cells": 36,
       "structural_score": 12
     },
@@ -337,8 +337,8 @@
       "category": "Animals",
       "gallery": "Creature Gallery",
       "difficulty": "Normal",
-      "pieces": 8,
-      "openings": 5,
+      "pieces": 10,
+      "openings": 4,
       "cells": 30,
       "structural_score": 9.67
     },
@@ -469,8 +469,8 @@
       "category": "Animals",
       "gallery": "Creature Gallery",
       "difficulty": "Normal",
-      "pieces": 10,
-      "openings": 7,
+      "pieces": 11,
+      "openings": 5,
       "cells": 33,
       "structural_score": 11.83
     },
@@ -481,7 +481,7 @@
       "category": "Animals",
       "gallery": "Creature Gallery",
       "difficulty": "Easy",
-      "pieces": 5,
+      "pieces": 6,
       "openings": 3,
       "cells": 16,
       "structural_score": 7.39
@@ -541,8 +541,8 @@
       "category": "Objects",
       "gallery": "Objects & Adventure",
       "difficulty": "Easy",
-      "pieces": 5,
-      "openings": 3,
+      "pieces": 8,
+      "openings": 2,
       "cells": 20,
       "structural_score": 6.11
     },
@@ -697,8 +697,8 @@
       "category": "Travel",
       "gallery": "Objects & Adventure",
       "difficulty": "Normal",
-      "pieces": 9,
-      "openings": 6,
+      "pieces": 12,
+      "openings": 3,
       "cells": 30,
       "structural_score": 10.67
     },
@@ -1177,7 +1177,7 @@
       "category": "Geometry",
       "gallery": "Symbol Lab",
       "difficulty": "Easy",
-      "pieces": 6,
+      "pieces": 8,
       "openings": 4,
       "cells": 18,
       "structural_score": 7
@@ -1213,8 +1213,8 @@
       "category": "Abstract",
       "gallery": "Symbol Lab",
       "difficulty": "Hard",
-      "pieces": 11,
-      "openings": 7,
+      "pieces": 12,
+      "openings": 5,
       "cells": 33,
       "structural_score": 12.83
     }
