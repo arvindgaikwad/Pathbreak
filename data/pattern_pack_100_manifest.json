@@ -986,7 +986,7 @@
       "gallery": "Everyday Signals",
       "difficulty": "Hard",
       "pieces": 10,
-      "openings": 5,
+      "openings": 2,
       "cells": 38,
       "structural_score": 12.11
     },
@@ -998,7 +998,7 @@
       "gallery": "Symbol Lab",
       "difficulty": "Normal",
       "pieces": 7,
-      "openings": 5,
+      "openings": 4,
       "cells": 24,
       "structural_score": 8.33
     },
@@ -1022,7 +1022,7 @@
       "gallery": "Symbol Lab",
       "difficulty": "Hard",
       "pieces": 11,
-      "openings": 6,
+      "openings": 4,
       "cells": 31,
       "structural_score": 12.72
     },
@@ -1034,7 +1034,7 @@
       "gallery": "Symbol Lab",
       "difficulty": "Normal",
       "pieces": 9,
-      "openings": 4,
+      "openings": 2,
       "cells": 31,
       "structural_score": 10.72
     },
@@ -1046,7 +1046,7 @@
       "gallery": "Symbol Lab",
       "difficulty": "Normal",
       "pieces": 8,
-      "openings": 4,
+      "openings": 1,
       "cells": 28,
       "structural_score": 9.56
     },
@@ -1070,7 +1070,7 @@
       "gallery": "Symbol Lab",
       "difficulty": "Hard",
       "pieces": 12,
-      "openings": 7,
+      "openings": 2,
       "cells": 41,
       "structural_score": 14.28
     },
@@ -1082,7 +1082,7 @@
       "gallery": "Symbol Lab",
       "difficulty": "Easy",
       "pieces": 4,
-      "openings": 4,
+      "openings": 1,
       "cells": 15,
       "structural_score": 4.83
     },
@@ -1094,7 +1094,7 @@
       "gallery": "Symbol Lab",
       "difficulty": "Easy",
       "pieces": 5,
-      "openings": 5,
+      "openings": 2,
       "cells": 20,
       "structural_score": 6.11
     },
