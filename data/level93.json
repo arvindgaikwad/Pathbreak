@@ -2,130 +2,34 @@
   "level_id": 93,
   "width": 9,
   "height": 9,
-  "difficulty": "Hard",
+  "difficulty": "Easy",
   "lives": 3,
-  "pattern": "Butterfly",
-  "pattern_variant": 3,
-  "pattern_code": "butterfly-c",
+  "pattern": "Diamond",
+  "pattern_code": "diamond",
+  "pattern_category": "Symbols",
+  "pattern_gallery": "Symbol Lab",
   "pieces": [
     {
       "cells": [
         [
-          8,
-          1
+          4,
+          4
         ],
         [
-          8,
-          0
-        ]
-      ],
-      "direction": [
-        0,
-        -1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          8,
-          8
-        ],
-        [
-          8,
-          7
-        ]
-      ],
-      "direction": [
-        0,
-        -1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          7,
-          2
-        ],
-        [
-          7,
-          1
-        ],
-        [
-          7,
-          0
-        ]
-      ],
-      "direction": [
-        0,
-        -1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          7,
-          8
-        ],
-        [
-          7,
-          7
-        ],
-        [
-          7,
-          6
-        ]
-      ],
-      "direction": [
-        0,
-        -1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          6,
+          4,
           3
         ],
         [
-          6,
+          4,
           2
         ],
         [
-          6,
+          4,
           1
         ],
         [
-          6,
+          4,
           0
-        ]
-      ],
-      "direction": [
-        0,
-        -1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          6,
-          8
-        ],
-        [
-          6,
-          7
-        ],
-        [
-          6,
-          6
-        ],
-        [
-          6,
-          5
         ]
       ],
       "direction": [
@@ -141,235 +45,71 @@
           4
         ],
         [
-          5,
-          3
-        ],
-        [
-          5,
-          2
-        ],
-        [
-          5,
-          1
-        ]
-      ],
-      "direction": [
-        0,
-        -1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          5,
-          7
-        ],
-        [
-          5,
-          6
-        ],
-        [
-          5,
-          5
-        ]
-      ],
-      "direction": [
-        0,
-        -1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          4,
-          3
-        ],
-        [
-          4,
+          6,
           4
         ],
         [
-          4,
-          5
+          7,
+          4
+        ],
+        [
+          8,
+          4
         ]
       ],
       "direction": [
-        0,
-        1
+        1,
+        0
       ],
       "head_endpoint": "end"
     },
     {
       "cells": [
         [
-          3,
+          4,
+          8
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "direction": [
+        0,
+        -1
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
           4
         ],
         [
           3,
-          3
-        ],
-        [
-          3,
-          2
-        ],
-        [
-          3,
-          1
+          4
         ]
       ],
       "direction": [
-        0,
-        -1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          3,
-          7
-        ],
-        [
-          3,
-          6
-        ],
-        [
-          3,
-          5
-        ]
-      ],
-      "direction": [
-        0,
-        -1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          2,
-          3
-        ],
-        [
-          2,
-          2
-        ],
-        [
-          2,
-          1
-        ],
-        [
-          2,
-          0
-        ]
-      ],
-      "direction": [
-        0,
-        -1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          2,
-          8
-        ],
-        [
-          2,
-          7
-        ],
-        [
-          2,
-          6
-        ],
-        [
-          2,
-          5
-        ]
-      ],
-      "direction": [
-        0,
-        -1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          1,
-          2
-        ],
-        [
-          1,
-          1
-        ],
-        [
-          1,
-          0
-        ]
-      ],
-      "direction": [
-        0,
-        -1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          1,
-          8
-        ],
-        [
-          1,
-          7
-        ],
-        [
-          1,
-          6
-        ]
-      ],
-      "direction": [
-        0,
-        -1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          0,
-          1
-        ],
-        [
-          0,
-          0
-        ]
-      ],
-      "direction": [
-        0,
-        -1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          0,
-          8
-        ],
-        [
-          0,
-          7
-        ]
-      ],
-      "direction": [
-        0,
-        -1
+        1,
+        0
       ],
       "head_endpoint": "end"
     }

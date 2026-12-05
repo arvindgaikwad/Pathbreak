@@ -4,24 +4,79 @@
   "height": 9,
   "difficulty": "Hard",
   "lives": 3,
-  "pattern": "Crown",
-  "pattern_variant": 4,
-  "pattern_code": "crown-d",
+  "pattern": "Hourglass",
+  "pattern_code": "hourglass",
+  "pattern_category": "Everyday",
+  "pattern_gallery": "Everyday Signals",
   "pieces": [
     {
       "cells": [
         [
-          8,
-          8
+          4,
+          1
         ],
         [
-          8,
+          3,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "direction": [
+        -1,
+        0
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          4,
+          7
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          1,
           7
         ]
       ],
       "direction": [
-        0,
-        -1
+        -1,
+        0
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          7,
+          1
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "direction": [
+        -1,
+        0
       ],
       "head_endpoint": "end"
     },
@@ -32,8 +87,29 @@
           7
         ],
         [
-          7,
-          6
+          6,
+          7
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "direction": [
+        -1,
+        0
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          2
         ]
       ],
       "direction": [
@@ -45,222 +121,12 @@
     {
       "cells": [
         [
-          6,
-          5
-        ],
-        [
-          6,
-          6
-        ]
-      ],
-      "direction": [
-        0,
-        1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          6,
-          1
-        ],
-        [
-          6,
-          2
-        ]
-      ],
-      "direction": [
-        0,
-        1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          5,
-          4
-        ],
-        [
-          5,
-          5
-        ],
-        [
-          5,
-          6
-        ],
-        [
-          5,
-          7
-        ]
-      ],
-      "direction": [
-        0,
-        1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          5,
-          1
-        ],
-        [
-          5,
-          2
-        ],
-        [
           5,
           3
-        ]
-      ],
-      "direction": [
-        0,
-        1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          4,
-          5
         ],
         [
-          4,
-          6
-        ],
-        [
-          4,
-          7
-        ],
-        [
-          4,
-          8
-        ]
-      ],
-      "direction": [
-        0,
-        1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          4,
-          1
-        ],
-        [
-          4,
+          5,
           2
-        ],
-        [
-          4,
-          3
-        ],
-        [
-          4,
-          4
-        ]
-      ],
-      "direction": [
-        0,
-        1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          3,
-          4
-        ],
-        [
-          3,
-          5
-        ],
-        [
-          3,
-          6
-        ],
-        [
-          3,
-          7
-        ]
-      ],
-      "direction": [
-        0,
-        1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          3,
-          1
-        ],
-        [
-          3,
-          2
-        ],
-        [
-          3,
-          3
-        ]
-      ],
-      "direction": [
-        0,
-        1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          2,
-          5
-        ],
-        [
-          2,
-          6
-        ]
-      ],
-      "direction": [
-        0,
-        1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          2,
-          1
-        ],
-        [
-          2,
-          2
-        ]
-      ],
-      "direction": [
-        0,
-        1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          1,
-          7
-        ],
-        [
-          1,
-          6
         ]
       ],
       "direction": [
@@ -272,12 +138,29 @@
     {
       "cells": [
         [
-          0,
-          8
+          3,
+          6
         ],
         [
-          0,
-          7
+          3,
+          5
+        ]
+      ],
+      "direction": [
+        0,
+        -1
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          5
         ]
       ],
       "direction": [

@@ -4,128 +4,53 @@
   "height": 9,
   "difficulty": "Normal",
   "lives": 3,
-  "pattern": "Flame",
-  "pattern_variant": 1,
-  "pattern_code": "flame-a",
+  "pattern": "Lightbulb",
+  "pattern_code": "lightbulb",
+  "pattern_category": "Tech",
+  "pattern_gallery": "Everyday Signals",
   "pieces": [
     {
       "cells": [
         [
-          3,
-          1
-        ],
-        [
-          4,
-          1
-        ],
-        [
-          5,
-          1
-        ]
-      ],
-      "direction": [
-        1,
-        0
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          3,
-          2
-        ],
-        [
-          4,
-          2
-        ],
-        [
-          5,
-          2
-        ]
-      ],
-      "direction": [
-        1,
-        0
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          4,
-          3
-        ],
-        [
-          3,
-          3
-        ],
-        [
-          2,
-          3
-        ]
-      ],
-      "direction": [
-        -1,
-        0
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          6,
-          3
-        ],
-        [
-          5,
-          3
-        ]
-      ],
-      "direction": [
-        -1,
-        0
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          4,
-          4
-        ],
-        [
-          3,
-          4
-        ],
-        [
-          2,
-          4
-        ],
-        [
-          1,
-          4
-        ]
-      ],
-      "direction": [
-        -1,
-        0
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
           7,
           4
         ],
         [
+          7,
+          3
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          1
+        ]
+      ],
+      "direction": [
+        0,
+        -1
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
           6,
-          4
+          6
         ],
         [
           5,
-          4
+          6
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          6
         ]
       ],
       "direction": [
@@ -137,66 +62,28 @@
     {
       "cells": [
         [
-          4,
-          5
+          1,
+          2
         ],
         [
-          3,
-          5
+          1,
+          3
         ],
         [
-          2,
-          5
+          1,
+          4
         ],
         [
           1,
           5
-        ]
-      ],
-      "direction": [
-        -1,
-        0
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          7,
-          5
-        ],
-        [
-          6,
-          5
-        ],
-        [
-          5,
-          5
-        ]
-      ],
-      "direction": [
-        -1,
-        0
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          4,
-          6
-        ],
-        [
-          3,
-          6
         ],
         [
           2,
-          6
+          5
         ]
       ],
       "direction": [
-        -1,
+        1,
         0
       ],
       "head_endpoint": "end"
@@ -204,12 +91,20 @@
     {
       "cells": [
         [
-          6,
-          6
+          5,
+          0
         ],
         [
-          5,
-          6
+          4,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          0
         ]
       ],
       "direction": [
@@ -236,6 +131,78 @@
       "direction": [
         1,
         0
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          8
+        ]
+      ],
+      "direction": [
+        1,
+        0
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "direction": [
+        1,
+        0
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "direction": [
+        -1,
+        0
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "direction": [
+        0,
+        -1
       ],
       "head_endpoint": "end"
     }

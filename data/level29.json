@@ -4,43 +4,56 @@
   "height": 9,
   "difficulty": "Normal",
   "lives": 3,
-  "pattern": "Leaf",
-  "pattern_variant": 3,
-  "pattern_code": "leaf-c",
+  "pattern": "Wave",
+  "pattern_code": "wave",
+  "pattern_category": "Nature",
+  "pattern_gallery": "Living World",
   "pieces": [
     {
       "cells": [
         [
-          8,
-          4
+          3,
+          2
         ],
         [
-          8,
-          5
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          2
         ]
       ],
       "direction": [
-        0,
-        1
+        -1,
+        0
       ],
       "head_endpoint": "end"
     },
     {
       "cells": [
         [
-          7,
+          4,
+          2
+        ],
+        [
+          4,
           3
         ],
         [
-          7,
+          4,
           4
         ],
         [
-          7,
+          4,
           5
         ],
         [
-          7,
+          4,
           6
         ]
       ],
@@ -53,218 +66,168 @@
     {
       "cells": [
         [
+          5,
+          4
+        ],
+        [
           6,
+          4
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          4
+        ]
+      ],
+      "direction": [
+        1,
+        0
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          5,
           5
         ],
         [
           6,
-          4
+          5
         ],
         [
-          6,
-          3
+          7,
+          5
         ],
         [
-          6,
-          2
+          8,
+          5
         ]
       ],
       "direction": [
-        0,
-        -1
+        1,
+        0
       ],
       "head_endpoint": "end"
     },
     {
       "cells": [
         [
-          6,
-          7
+          3,
+          6
         ],
         [
-          6,
+          2,
+          6
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          0,
           6
         ]
       ],
       "direction": [
-        0,
-        -1
+        -1,
+        0
       ],
       "head_endpoint": "end"
     },
     {
       "cells": [
         [
-          5,
-          4
+          0,
+          1
         ],
         [
-          5,
-          3
+          1,
+          1
         ],
         [
-          5,
-          2
-        ],
-        [
-          5,
+          2,
           1
         ]
       ],
       "direction": [
-        0,
-        -1
+        1,
+        0
       ],
       "head_endpoint": "end"
     },
     {
       "cells": [
         [
-          5,
+          0,
           7
-        ],
-        [
-          5,
-          6
-        ],
-        [
-          5,
-          5
-        ]
-      ],
-      "direction": [
-        0,
-        -1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          4,
-          4
-        ],
-        [
-          4,
-          3
-        ],
-        [
-          4,
-          2
-        ],
-        [
-          4,
-          1
-        ]
-      ],
-      "direction": [
-        0,
-        -1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          4,
-          7
-        ],
-        [
-          4,
-          6
-        ],
-        [
-          4,
-          5
-        ]
-      ],
-      "direction": [
-        0,
-        -1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          3,
-          5
-        ],
-        [
-          3,
-          4
-        ],
-        [
-          3,
-          3
-        ],
-        [
-          3,
-          2
-        ]
-      ],
-      "direction": [
-        0,
-        -1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          3,
-          7
-        ],
-        [
-          3,
-          6
-        ]
-      ],
-      "direction": [
-        0,
-        -1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          2,
-          3
-        ],
-        [
-          2,
-          4
-        ],
-        [
-          2,
-          5
-        ],
-        [
-          2,
-          6
-        ]
-      ],
-      "direction": [
-        0,
-        1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          1,
-          4
         ],
         [
           1,
+          7
+        ],
+        [
+          2,
+          7
+        ]
+      ],
+      "direction": [
+        1,
+        0
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "direction": [
+        -1,
+        0
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "direction": [
+        1,
+        0
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          3,
+          5
+        ],
+        [
+          2,
           5
         ]
       ],
       "direction": [
-        0,
-        1
+        -1,
+        0
       ],
       "head_endpoint": "end"
     }

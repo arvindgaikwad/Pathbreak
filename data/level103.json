@@ -2,105 +2,101 @@
   "level_id": 103,
   "width": 9,
   "height": 9,
-  "difficulty": "Easy",
+  "difficulty": "Normal",
   "lives": 3,
-  "pattern": "Maze",
-  "pattern_variant": 1,
-  "pattern_code": "maze-a",
+  "pattern": "Plus",
+  "pattern_code": "plus",
+  "pattern_category": "Symbols",
+  "pattern_gallery": "Symbol Lab",
   "pieces": [
     {
       "cells": [
         [
-          3,
-          0
+          4,
+          4
         ],
         [
-          2,
-          0
+          4,
+          3
         ],
         [
-          1,
-          0
+          4,
+          2
         ],
         [
-          0,
-          0
+          4,
+          1
         ]
       ],
       "direction": [
-        -1,
-        0
+        0,
+        -1
       ],
       "head_endpoint": "end"
     },
     {
       "cells": [
         [
-          6,
-          0
+          5,
+          4
         ],
         [
           5,
-          0
-        ],
-        [
-          4,
-          0
-        ]
-      ],
-      "direction": [
-        -1,
-        0
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          8,
-          0
-        ],
-        [
-          7,
-          0
-        ]
-      ],
-      "direction": [
-        -1,
-        0
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          4,
-          2
-        ],
-        [
-          3,
-          2
-        ],
-        [
-          2,
-          2
-        ]
-      ],
-      "direction": [
-        -1,
-        0
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          6,
-          2
+          3
         ],
         [
           5,
           2
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "direction": [
+        0,
+        -1
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "direction": [
+        1,
+        0
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          4
         ]
       ],
       "direction": [
@@ -112,20 +108,20 @@
     {
       "cells": [
         [
-          2,
-          6
-        ],
-        [
           1,
-          6
+          5
         ],
         [
-          0,
-          6
+          2,
+          5
+        ],
+        [
+          3,
+          5
         ]
       ],
       "direction": [
-        -1,
+        1,
         0
       ],
       "head_endpoint": "end"
@@ -137,12 +133,12 @@
           6
         ],
         [
-          3,
+          5,
           6
         ]
       ],
       "direction": [
-        -1,
+        1,
         0
       ],
       "head_endpoint": "end"
@@ -150,16 +146,29 @@
     {
       "cells": [
         [
-          8,
-          6
+          4,
+          7
         ],
         [
+          5,
+          7
+        ]
+      ],
+      "direction": [
+        1,
+        0
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
           7,
-          6
+          4
         ],
         [
           6,
-          6
+          4
         ]
       ],
       "direction": [

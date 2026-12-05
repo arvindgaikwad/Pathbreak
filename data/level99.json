@@ -4,57 +4,83 @@
   "height": 9,
   "difficulty": "Easy",
   "lives": 3,
-  "pattern": "Spiral",
-  "pattern_variant": 1,
-  "pattern_code": "spiral-a",
+  "pattern": "Arrow Up",
+  "pattern_code": "arrow-up",
+  "pattern_category": "Symbols",
+  "pattern_gallery": "Symbol Lab",
   "pieces": [
     {
       "cells": [
         [
           3,
-          0
+          7
         ],
         [
-          2,
-          0
+          3,
+          6
         ],
         [
-          1,
-          0
+          3,
+          5
         ],
         [
-          0,
-          0
+          3,
+          4
         ]
       ],
       "direction": [
-        -1,
-        0
+        0,
+        -1
       ],
       "head_endpoint": "end"
     },
     {
       "cells": [
         [
-          7,
-          0
-        ],
-        [
-          6,
-          0
-        ],
-        [
-          5,
-          0
+          4,
+          7
         ],
         [
           4,
-          0
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          4
         ]
       ],
       "direction": [
-        -1,
-        0
+        0,
+        -1
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "direction": [
+        0,
+        -1
       ],
       "head_endpoint": "end"
     },
@@ -62,103 +88,19 @@
       "cells": [
         [
           3,
-          2
-        ],
-        [
-          2,
-          2
-        ],
-        [
-          1,
-          2
-        ]
-      ],
-      "direction": [
-        -1,
-        0
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          5,
-          2
+          8
         ],
         [
           4,
-          2
-        ]
-      ],
-      "direction": [
-        -1,
-        0
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          3,
-          4
-        ],
-        [
-          4,
-          4
+          8
         ],
         [
           5,
-          4
+          8
         ]
       ],
       "direction": [
         1,
-        0
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          4,
-          6
-        ],
-        [
-          3,
-          6
-        ],
-        [
-          2,
-          6
-        ],
-        [
-          1,
-          6
-        ]
-      ],
-      "direction": [
-        -1,
-        0
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          7,
-          6
-        ],
-        [
-          6,
-          6
-        ],
-        [
-          5,
-          6
-        ]
-      ],
-      "direction": [
-        -1,
         0
       ],
       "head_endpoint": "end"

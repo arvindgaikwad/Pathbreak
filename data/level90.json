@@ -4,102 +4,77 @@
   "height": 9,
   "difficulty": "Normal",
   "lives": 3,
-  "pattern": "Key",
-  "pattern_variant": 4,
-  "pattern_code": "key-d",
+  "pattern": "Bell",
+  "pattern_code": "bell",
+  "pattern_category": "Music",
+  "pattern_gallery": "Everyday Signals",
   "pieces": [
     {
       "cells": [
         [
-          8,
-          7
+          5,
+          6
         ],
         [
-          8,
+          4,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          1,
           6
         ]
       ],
       "direction": [
-        0,
-        -1
+        -1,
+        0
       ],
       "head_endpoint": "end"
     },
     {
       "cells": [
         [
-          7,
-          8
-        ],
-        [
-          7,
-          7
-        ],
-        [
-          7,
-          6
-        ],
-        [
-          7,
+          6,
           5
-        ]
-      ],
-      "direction": [
-        0,
-        -1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          5,
-          3
         ],
         [
-          5,
+          6,
           4
         ],
         [
-          5,
-          5
-        ]
-      ],
-      "direction": [
-        0,
-        1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          5,
-          1
-        ],
-        [
-          5,
-          2
-        ]
-      ],
-      "direction": [
-        0,
-        1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          4,
+          6,
           3
         ],
         [
-          4,
+          6,
+          2
+        ]
+      ],
+      "direction": [
+        0,
+        -1
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
           4
         ],
         [
-          4,
+          2,
           5
         ]
       ],
@@ -112,17 +87,46 @@
     {
       "cells": [
         [
-          4,
+          3,
+          2
+        ],
+        [
+          3,
           1
         ],
         [
           4,
-          2
+          1
+        ],
+        [
+          5,
+          1
         ]
       ],
       "direction": [
-        0,
-        1
+        1,
+        0
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "direction": [
+        1,
+        0
       ],
       "head_endpoint": "end"
     },
@@ -133,101 +137,34 @@
           8
         ],
         [
-          3,
-          7
+          4,
+          8
         ],
         [
-          3,
+          5,
+          8
+        ]
+      ],
+      "direction": [
+        1,
+        0
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          7,
           6
         ],
         [
-          3,
-          5
-        ]
-      ],
-      "direction": [
-        0,
-        -1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          2,
+          6,
           6
-        ],
-        [
-          2,
-          7
         ]
       ],
       "direction": [
-        0,
-        1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          2,
-          1
-        ],
-        [
-          2,
-          2
-        ],
-        [
-          2,
-          3
-        ]
-      ],
-      "direction": [
-        0,
-        1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          1,
-          3
-        ],
-        [
-          1,
-          2
-        ],
-        [
-          1,
-          1
-        ]
-      ],
-      "direction": [
-        0,
-        -1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          0,
-          3
-        ],
-        [
-          0,
-          2
-        ],
-        [
-          0,
-          1
-        ]
-      ],
-      "direction": [
-        0,
-        -1
+        -1,
+        0
       ],
       "head_endpoint": "end"
     }

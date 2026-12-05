@@ -1,73 +1,51 @@
-# Pathbreak — Pattern Pack 100
+# Pathbreak — 100 Unique Pattern Gallery
 
-**Status:** candidate content pack; human playtest pending  
 **Branch:** `codex/pattern-level-pack-100`  
-**Base:** `codex/production-level-studio-v1`
+**Status:** candidate content pack; local regression + human playtest pending.
 
-This branch adds **100 patterned puzzle candidates as Levels 11–110** without changing Levels 1–10.
+## Product decision
 
-## Content design
+The earlier 25-motifs × 4-variants plan is retired.
 
-The pack uses 25 recognizable motif families with four distinct layouts each:
+Levels **11–110 now use 100 different named patterns**. A level may share the same Pathbreak rules, but it must not simply be a rotated/reflected variant of another motif.
 
-1. Heart
-2. Diamond
-3. Arrow
-4. Lightning
-5. Leaf
-6. Moon
-7. Sun
-8. Flower
-9. Star
-10. Ring
-11. Wave
-12. Mountain
-13. Tree
-14. Fish
-15. Shield
-16. Crown
-17. Hourglass
-18. Flame
-19. Gem
-20. Key
-21. Butterfly
-22. Infinity
-23. Spiral
-24. Maze
-25. Cross
+## Galleries
 
-The four variants change stroke decomposition and orientation/transform, so these are structured pattern boards rather than random scatter.
+- **Living World** — plants, weather and natural shapes
+- **Creature Gallery** — animals and creature silhouettes
+- **Objects & Adventure** — architecture, tools and travel icons
+- **Everyday Signals** — household, technology and music
+- **Symbol Lab** — geometric, symbolic and abstract art
 
-## Locked Pathbreak rules
+Level 11 intentionally starts with **Heart** as the signature pattern.
 
-- Each piece is an independent ordered path.
-- Cells are stored **tail → head**.
-- Every segment is cardinally adjacent.
-- The compatibility direction is derived from the final segment.
-- No cell is shared by two pieces.
-- Every generated board has at least one full solver-clearable removal sequence.
-- Existing gameplay movement, snake/uncoil and hint rules are unchanged.
+## Uniqueness rules
 
-## Quality status
+The pack test rejects:
+- duplicate pattern names;
+- duplicate occupied-cell silhouettes;
+- invalid ordered paths;
+- overlaps/out-of-bounds cells;
+- boards with no opening;
+- boards the shared solver cannot fully clear.
 
-These 100 files are **candidates**, not automatically approved launch content. Solver validity is necessary but does not prove human difficulty, pattern readability, or fun.
+Every piece remains an independent canonical **tail → head** path and the compatibility direction comes from its final segment.
 
-Production gate:
+## Important quality status
 
-`validate → real-game preview → human playtest → tune → approve`
+Automation proves validity and uniqueness. It does **not** prove that every icon is immediately recognizable, fun, well-balanced, or correctly rated for difficulty.
 
-The manifest at `data/pattern_pack_100_manifest.json` records motif, variant, structural difficulty label, piece count and opening count for each level.
+The approval loop remains:
 
-## Validation
+`validate → preview on real gameplay → human recognition/playtest → tune → approve`
 
-Run:
+## Content idea carried forward
 
-```bash
-"$GODOT" --headless --path . --script tests/test_pattern_pack_levels.gd
-```
+Use the pattern name as a collection/reveal reward rather than an answer:
 
-Expected:
+- before solve: show only the board and gallery;
+- after solve: reveal the artwork title, e.g. **“Heart Complete”**;
+- build a Gallery/Collection screen showing completed silhouettes;
+- special packs can later use seasonal or themed art without changing the core puzzle rules.
 
-```text
-Pattern pack levels: 100/100 passed
-```
+This makes Pattern content part of Pathbreak identity instead of decorative level naming.

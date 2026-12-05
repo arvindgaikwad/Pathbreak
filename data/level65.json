@@ -4,32 +4,37 @@
   "height": 9,
   "difficulty": "Normal",
   "lives": 3,
-  "pattern": "Fish",
-  "pattern_variant": 3,
-  "pattern_code": "fish-c",
+  "pattern": "Car",
+  "pattern_code": "car",
+  "pattern_category": "Travel",
+  "pattern_gallery": "Objects & Adventure",
   "pieces": [
     {
       "cells": [
         [
-          7,
+          1,
           5
         ],
         [
-          7,
+          1,
           4
         ],
         [
-          7,
-          3
+          2,
+          4
         ],
         [
-          7,
-          2
+          3,
+          4
+        ],
+        [
+          4,
+          4
         ]
       ],
       "direction": [
-        0,
-        -1
+        1,
+        0
       ],
       "head_endpoint": "end"
     },
@@ -37,7 +42,19 @@
       "cells": [
         [
           7,
-          8
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          6
         ],
         [
           7,
@@ -46,41 +63,12 @@
       ],
       "direction": [
         0,
-        -1
+        1
       ],
       "head_endpoint": "end"
     },
     {
       "cells": [
-        [
-          6,
-          4
-        ],
-        [
-          6,
-          3
-        ],
-        [
-          6,
-          2
-        ],
-        [
-          6,
-          1
-        ]
-      ],
-      "direction": [
-        0,
-        -1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          6,
-          8
-        ],
         [
           6,
           7
@@ -90,38 +78,50 @@
           6
         ],
         [
+          5,
+          6
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "direction": [
+        -1,
+        0
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          2
+        ],
+        [
           6,
-          5
-        ]
-      ],
-      "direction": [
-        0,
-        -1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          5,
-          3
-        ],
-        [
-          5,
           2
-        ],
-        [
-          5,
-          1
-        ],
-        [
-          5,
-          0
         ]
       ],
       "direction": [
-        0,
-        -1
+        1,
+        0
       ],
       "head_endpoint": "end"
     },
@@ -129,87 +129,33 @@
       "cells": [
         [
           5,
+          4
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "direction": [
+        1,
+        0
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          2,
           6
         ],
         [
-          5,
-          5
-        ],
-        [
-          5,
-          4
-        ]
-      ],
-      "direction": [
-        0,
-        -1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          5,
-          8
-        ],
-        [
-          5,
-          7
-        ]
-      ],
-      "direction": [
-        0,
-        -1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          4,
-          4
-        ],
-        [
-          4,
-          3
-        ],
-        [
-          4,
-          2
-        ],
-        [
-          4,
-          1
-        ]
-      ],
-      "direction": [
-        0,
-        -1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          4,
-          8
-        ],
-        [
-          4,
-          7
-        ],
-        [
-          4,
+          1,
           6
-        ],
-        [
-          4,
-          5
         ]
       ],
       "direction": [
-        0,
-        -1
+        -1,
+        0
       ],
       "head_endpoint": "end"
     },
@@ -217,41 +163,16 @@
       "cells": [
         [
           3,
-          5
+          7
         ],
         [
-          3,
-          4
-        ],
-        [
-          3,
-          3
-        ],
-        [
-          3,
-          2
-        ]
-      ],
-      "direction": [
-        0,
-        -1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          3,
-          8
-        ],
-        [
-          3,
+          2,
           7
         ]
       ],
       "direction": [
-        0,
-        -1
+        -1,
+        0
       ],
       "head_endpoint": "end"
     }

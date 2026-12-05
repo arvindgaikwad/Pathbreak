@@ -4,91 +4,53 @@
   "height": 9,
   "difficulty": "Hard",
   "lives": 3,
-  "pattern": "Key",
-  "pattern_variant": 3,
-  "pattern_code": "key-c",
+  "pattern": "Headphones",
+  "pattern_code": "headphones",
+  "pattern_category": "Music",
+  "pattern_gallery": "Everyday Signals",
   "pieces": [
     {
       "cells": [
         [
-          8,
-          3
-        ],
-        [
-          8,
-          2
-        ],
-        [
-          8,
-          1
-        ]
-      ],
-      "direction": [
-        0,
-        -1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          8,
+          1,
           5
         ],
         [
-          8,
-          4
-        ]
-      ],
-      "direction": [
-        0,
-        -1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          7,
-          1
-        ],
-        [
-          7,
-          0
-        ]
-      ],
-      "direction": [
-        0,
-        -1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          7,
+          1,
           6
         ],
         [
-          7,
-          5
-        ]
-      ],
-      "direction": [
-        0,
-        -1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          6,
-          1
+          1,
+          7
         ],
         [
-          6,
-          0
+          1,
+          8
+        ]
+      ],
+      "direction": [
+        0,
+        1
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          2
         ]
       ],
       "direction": [
@@ -99,51 +61,117 @@
     },
     {
       "cells": [
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "direction": [
+        0,
+        1
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ]
+      ],
+      "direction": [
+        0,
+        1
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          6,
+          5
+        ],
         [
           6,
           6
         ],
         [
           6,
-          5
+          7
+        ],
+        [
+          6,
+          8
         ]
       ],
       "direction": [
         0,
-        -1
+        1
       ],
       "head_endpoint": "end"
     },
     {
       "cells": [
         [
-          5,
-          3
-        ],
-        [
-          5,
-          2
-        ],
-        [
-          5,
-          1
-        ]
-      ],
-      "direction": [
-        0,
-        -1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          5,
+          8,
           5
         ],
         [
-          5,
-          4
+          8,
+          6
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          8,
+          8
+        ]
+      ],
+      "direction": [
+        0,
+        1
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          7,
+          8
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          7,
+          6
         ]
       ],
       "direction": [
@@ -155,11 +183,11 @@
     {
       "cells": [
         [
-          4,
+          1,
           3
         ],
         [
-          4,
+          1,
           4
         ]
       ],
@@ -172,25 +200,17 @@
     {
       "cells": [
         [
-          3,
-          6
+          2,
+          1
         ],
         [
-          3,
-          5
-        ],
-        [
-          3,
-          4
-        ],
-        [
-          3,
-          3
+          2,
+          2
         ]
       ],
       "direction": [
         0,
-        -1
+        1
       ],
       "head_endpoint": "end"
     },
@@ -198,96 +218,33 @@
       "cells": [
         [
           3,
-          8
+          0
         ],
         [
-          3,
-          7
+          4,
+          0
         ]
       ],
       "direction": [
-        0,
-        -1
+        1,
+        0
       ],
       "head_endpoint": "end"
     },
     {
       "cells": [
         [
-          2,
-          4
+          5,
+          1
         ],
         [
-          2,
-          3
+          6,
+          1
         ]
       ],
       "direction": [
-        0,
-        -1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          2,
-          8
-        ],
-        [
-          2,
-          7
-        ],
-        [
-          2,
-          6
-        ]
-      ],
-      "direction": [
-        0,
-        -1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          1,
-          6
-        ],
-        [
-          1,
-          5
-        ],
-        [
-          1,
-          4
-        ],
-        [
-          1,
-          3
-        ]
-      ],
-      "direction": [
-        0,
-        -1
-      ],
-      "head_endpoint": "end"
-    },
-    {
-      "cells": [
-        [
-          1,
-          8
-        ],
-        [
-          1,
-          7
-        ]
-      ],
-      "direction": [
-        0,
-        -1
+        1,
+        0
       ],
       "head_endpoint": "end"
     }
