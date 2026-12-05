@@ -1106,7 +1106,7 @@
       "gallery": "Symbol Lab",
       "difficulty": "Normal",
       "pieces": 10,
-      "openings": 6,
+      "openings": 5,
       "cells": 32,
       "structural_score": 11.78
     },
@@ -1130,7 +1130,7 @@
       "gallery": "Symbol Lab",
       "difficulty": "Normal",
       "pieces": 8,
-      "openings": 6,
+      "openings": 4,
       "cells": 24,
       "structural_score": 9.33
     },
@@ -1142,7 +1142,7 @@
       "gallery": "Symbol Lab",
       "difficulty": "Hard",
       "pieces": 11,
-      "openings": 7,
+      "openings": 5,
       "cells": 37,
       "structural_score": 13.06
     },
@@ -1154,7 +1154,7 @@
       "gallery": "Symbol Lab",
       "difficulty": "Normal",
       "pieces": 9,
-      "openings": 4,
+      "openings": 3,
       "cells": 24,
       "structural_score": 10.33
     },
@@ -1166,7 +1166,7 @@
       "gallery": "Symbol Lab",
       "difficulty": "Normal",
       "pieces": 10,
-      "openings": 4,
+      "openings": 1,
       "cells": 32,
       "structural_score": 11.78
     },
@@ -1202,7 +1202,7 @@
       "gallery": "Symbol Lab",
       "difficulty": "Easy",
       "pieces": 6,
-      "openings": 4,
+      "openings": 3,
       "cells": 20,
       "structural_score": 7.11
     },
