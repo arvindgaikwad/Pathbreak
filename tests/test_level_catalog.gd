@@ -43,4 +43,5 @@ func _expected_total_from_manifest() -> int:
 	var parsed = JSON.parse_string(file.get_as_text())
 	if not parsed is Dictionary:
 		return 0
-	return int((parsed as Dictionary).get("last_level", 0))
+	var data: Dictionary = parsed
+	return int(data.get("last_level", 0))
