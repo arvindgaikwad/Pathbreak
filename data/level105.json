@@ -1,0 +1,172 @@
+{
+  "level_id": 105,
+  "width": 9,
+  "height": 9,
+  "difficulty": "Easy",
+  "lives": 3,
+  "pattern": "Maze",
+  "pattern_variant": 3,
+  "pattern_code": "maze-c",
+  "pieces": [
+    {
+      "cells": [
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          8,
+          0
+        ]
+      ],
+      "direction": [
+        0,
+        -1
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          8,
+          6
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          8,
+          4
+        ]
+      ],
+      "direction": [
+        0,
+        -1
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          7
+        ]
+      ],
+      "direction": [
+        0,
+        -1
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "direction": [
+        0,
+        -1
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          5
+        ]
+      ],
+      "direction": [
+        0,
+        -1
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "direction": [
+        0,
+        -1
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "direction": [
+        0,
+        -1
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "direction": [
+        0,
+        -1
+      ],
+      "head_endpoint": "end"
+    }
+  ]
+}

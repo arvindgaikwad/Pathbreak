@@ -1,0 +1,941 @@
+{
+  "pack": "Pathbreak Pattern Pack 100",
+  "status": "candidate",
+  "first_level": 11,
+  "last_level": 110,
+  "count": 100,
+  "board_size": [
+    9,
+    9
+  ],
+  "families": [
+    "Heart",
+    "Diamond",
+    "Arrow",
+    "Lightning",
+    "Leaf",
+    "Moon",
+    "Sun",
+    "Flower",
+    "Star",
+    "Ring",
+    "Wave",
+    "Mountain",
+    "Tree",
+    "Fish",
+    "Shield",
+    "Crown",
+    "Hourglass",
+    "Flame",
+    "Gem",
+    "Key",
+    "Butterfly",
+    "Infinity",
+    "Spiral",
+    "Maze",
+    "Cross"
+  ],
+  "note": "Solver-clearable candidates. Human readability/difficulty playtest is still required.",
+  "levels": [
+    {
+      "level": 11,
+      "pattern": "Heart",
+      "variant": 1,
+      "code": "heart-a",
+      "difficulty": "Normal",
+      "pieces": 12,
+      "openings": 6
+    },
+    {
+      "level": 12,
+      "pattern": "Heart",
+      "variant": 2,
+      "code": "heart-b",
+      "difficulty": "Hard",
+      "pieces": 14,
+      "openings": 9
+    },
+    {
+      "level": 13,
+      "pattern": "Heart",
+      "variant": 3,
+      "code": "heart-c",
+      "difficulty": "Normal",
+      "pieces": 12,
+      "openings": 6
+    },
+    {
+      "level": 14,
+      "pattern": "Heart",
+      "variant": 4,
+      "code": "heart-d",
+      "difficulty": "Hard",
+      "pieces": 14,
+      "openings": 9
+    },
+    {
+      "level": 15,
+      "pattern": "Diamond",
+      "variant": 1,
+      "code": "diamond-a",
+      "difficulty": "Normal",
+      "pieces": 13,
+      "openings": 7
+    },
+    {
+      "level": 16,
+      "pattern": "Diamond",
+      "variant": 2,
+      "code": "diamond-b",
+      "difficulty": "Normal",
+      "pieces": 13,
+      "openings": 7
+    },
+    {
+      "level": 17,
+      "pattern": "Diamond",
+      "variant": 3,
+      "code": "diamond-c",
+      "difficulty": "Normal",
+      "pieces": 13,
+      "openings": 7
+    },
+    {
+      "level": 18,
+      "pattern": "Diamond",
+      "variant": 4,
+      "code": "diamond-d",
+      "difficulty": "Normal",
+      "pieces": 13,
+      "openings": 7
+    },
+    {
+      "level": 19,
+      "pattern": "Arrow",
+      "variant": 1,
+      "code": "arrow-a",
+      "difficulty": "Normal",
+      "pieces": 10,
+      "openings": 8
+    },
+    {
+      "level": 20,
+      "pattern": "Arrow",
+      "variant": 2,
+      "code": "arrow-b",
+      "difficulty": "Normal",
+      "pieces": 9,
+      "openings": 5
+    },
+    {
+      "level": 21,
+      "pattern": "Arrow",
+      "variant": 3,
+      "code": "arrow-c",
+      "difficulty": "Normal",
+      "pieces": 10,
+      "openings": 8
+    },
+    {
+      "level": 22,
+      "pattern": "Arrow",
+      "variant": 4,
+      "code": "arrow-d",
+      "difficulty": "Normal",
+      "pieces": 9,
+      "openings": 5
+    },
+    {
+      "level": 23,
+      "pattern": "Lightning",
+      "variant": 1,
+      "code": "lightning-a",
+      "difficulty": "Normal",
+      "pieces": 9,
+      "openings": 9
+    },
+    {
+      "level": 24,
+      "pattern": "Lightning",
+      "variant": 2,
+      "code": "lightning-b",
+      "difficulty": "Easy",
+      "pieces": 8,
+      "openings": 5
+    },
+    {
+      "level": 25,
+      "pattern": "Lightning",
+      "variant": 3,
+      "code": "lightning-c",
+      "difficulty": "Normal",
+      "pieces": 9,
+      "openings": 9
+    },
+    {
+      "level": 26,
+      "pattern": "Lightning",
+      "variant": 4,
+      "code": "lightning-d",
+      "difficulty": "Easy",
+      "pieces": 8,
+      "openings": 5
+    },
+    {
+      "level": 27,
+      "pattern": "Leaf",
+      "variant": 1,
+      "code": "leaf-a",
+      "difficulty": "Normal",
+      "pieces": 12,
+      "openings": 8
+    },
+    {
+      "level": 28,
+      "pattern": "Leaf",
+      "variant": 2,
+      "code": "leaf-b",
+      "difficulty": "Normal",
+      "pieces": 11,
+      "openings": 7
+    },
+    {
+      "level": 29,
+      "pattern": "Leaf",
+      "variant": 3,
+      "code": "leaf-c",
+      "difficulty": "Normal",
+      "pieces": 12,
+      "openings": 8
+    },
+    {
+      "level": 30,
+      "pattern": "Leaf",
+      "variant": 4,
+      "code": "leaf-d",
+      "difficulty": "Normal",
+      "pieces": 11,
+      "openings": 7
+    },
+    {
+      "level": 31,
+      "pattern": "Moon",
+      "variant": 1,
+      "code": "moon-a",
+      "difficulty": "Normal",
+      "pieces": 13,
+      "openings": 9
+    },
+    {
+      "level": 32,
+      "pattern": "Moon",
+      "variant": 2,
+      "code": "moon-b",
+      "difficulty": "Hard",
+      "pieces": 14,
+      "openings": 6
+    },
+    {
+      "level": 33,
+      "pattern": "Moon",
+      "variant": 3,
+      "code": "moon-c",
+      "difficulty": "Normal",
+      "pieces": 13,
+      "openings": 9
+    },
+    {
+      "level": 34,
+      "pattern": "Moon",
+      "variant": 4,
+      "code": "moon-d",
+      "difficulty": "Hard",
+      "pieces": 14,
+      "openings": 6
+    },
+    {
+      "level": 35,
+      "pattern": "Sun",
+      "variant": 1,
+      "code": "sun-a",
+      "difficulty": "Normal",
+      "pieces": 11,
+      "openings": 5
+    },
+    {
+      "level": 36,
+      "pattern": "Sun",
+      "variant": 2,
+      "code": "sun-b",
+      "difficulty": "Normal",
+      "pieces": 11,
+      "openings": 5
+    },
+    {
+      "level": 37,
+      "pattern": "Sun",
+      "variant": 3,
+      "code": "sun-c",
+      "difficulty": "Normal",
+      "pieces": 11,
+      "openings": 5
+    },
+    {
+      "level": 38,
+      "pattern": "Sun",
+      "variant": 4,
+      "code": "sun-d",
+      "difficulty": "Normal",
+      "pieces": 11,
+      "openings": 5
+    },
+    {
+      "level": 39,
+      "pattern": "Flower",
+      "variant": 1,
+      "code": "flower-a",
+      "difficulty": "Hard",
+      "pieces": 16,
+      "openings": 9
+    },
+    {
+      "level": 40,
+      "pattern": "Flower",
+      "variant": 2,
+      "code": "flower-b",
+      "difficulty": "Hard",
+      "pieces": 15,
+      "openings": 7
+    },
+    {
+      "level": 41,
+      "pattern": "Flower",
+      "variant": 3,
+      "code": "flower-c",
+      "difficulty": "Hard",
+      "pieces": 16,
+      "openings": 9
+    },
+    {
+      "level": 42,
+      "pattern": "Flower",
+      "variant": 4,
+      "code": "flower-d",
+      "difficulty": "Hard",
+      "pieces": 15,
+      "openings": 7
+    },
+    {
+      "level": 43,
+      "pattern": "Star",
+      "variant": 1,
+      "code": "star-a",
+      "difficulty": "Hard",
+      "pieces": 14,
+      "openings": 7
+    },
+    {
+      "level": 44,
+      "pattern": "Star",
+      "variant": 2,
+      "code": "star-b",
+      "difficulty": "Hard",
+      "pieces": 16,
+      "openings": 9
+    },
+    {
+      "level": 45,
+      "pattern": "Star",
+      "variant": 3,
+      "code": "star-c",
+      "difficulty": "Hard",
+      "pieces": 14,
+      "openings": 7
+    },
+    {
+      "level": 46,
+      "pattern": "Star",
+      "variant": 4,
+      "code": "star-d",
+      "difficulty": "Hard",
+      "pieces": 16,
+      "openings": 9
+    },
+    {
+      "level": 47,
+      "pattern": "Ring",
+      "variant": 1,
+      "code": "ring-a",
+      "difficulty": "Hard",
+      "pieces": 16,
+      "openings": 9
+    },
+    {
+      "level": 48,
+      "pattern": "Ring",
+      "variant": 2,
+      "code": "ring-b",
+      "difficulty": "Hard",
+      "pieces": 16,
+      "openings": 9
+    },
+    {
+      "level": 49,
+      "pattern": "Ring",
+      "variant": 3,
+      "code": "ring-c",
+      "difficulty": "Hard",
+      "pieces": 16,
+      "openings": 9
+    },
+    {
+      "level": 50,
+      "pattern": "Ring",
+      "variant": 4,
+      "code": "ring-d",
+      "difficulty": "Hard",
+      "pieces": 16,
+      "openings": 9
+    },
+    {
+      "level": 51,
+      "pattern": "Wave",
+      "variant": 1,
+      "code": "wave-a",
+      "difficulty": "Normal",
+      "pieces": 9,
+      "openings": 9
+    },
+    {
+      "level": 52,
+      "pattern": "Wave",
+      "variant": 2,
+      "code": "wave-b",
+      "difficulty": "Hard",
+      "pieces": 14,
+      "openings": 8
+    },
+    {
+      "level": 53,
+      "pattern": "Wave",
+      "variant": 3,
+      "code": "wave-c",
+      "difficulty": "Normal",
+      "pieces": 9,
+      "openings": 9
+    },
+    {
+      "level": 54,
+      "pattern": "Wave",
+      "variant": 4,
+      "code": "wave-d",
+      "difficulty": "Hard",
+      "pieces": 14,
+      "openings": 8
+    },
+    {
+      "level": 55,
+      "pattern": "Mountain",
+      "variant": 1,
+      "code": "mountain-a",
+      "difficulty": "Normal",
+      "pieces": 9,
+      "openings": 5
+    },
+    {
+      "level": 56,
+      "pattern": "Mountain",
+      "variant": 2,
+      "code": "mountain-b",
+      "difficulty": "Normal",
+      "pieces": 9,
+      "openings": 9
+    },
+    {
+      "level": 57,
+      "pattern": "Mountain",
+      "variant": 3,
+      "code": "mountain-c",
+      "difficulty": "Normal",
+      "pieces": 9,
+      "openings": 5
+    },
+    {
+      "level": 58,
+      "pattern": "Mountain",
+      "variant": 4,
+      "code": "mountain-d",
+      "difficulty": "Normal",
+      "pieces": 9,
+      "openings": 9
+    },
+    {
+      "level": 59,
+      "pattern": "Tree",
+      "variant": 1,
+      "code": "tree-a",
+      "difficulty": "Hard",
+      "pieces": 14,
+      "openings": 9
+    },
+    {
+      "level": 60,
+      "pattern": "Tree",
+      "variant": 2,
+      "code": "tree-b",
+      "difficulty": "Normal",
+      "pieces": 13,
+      "openings": 5
+    },
+    {
+      "level": 61,
+      "pattern": "Tree",
+      "variant": 3,
+      "code": "tree-c",
+      "difficulty": "Hard",
+      "pieces": 14,
+      "openings": 9
+    },
+    {
+      "level": 62,
+      "pattern": "Tree",
+      "variant": 4,
+      "code": "tree-d",
+      "difficulty": "Normal",
+      "pieces": 13,
+      "openings": 5
+    },
+    {
+      "level": 63,
+      "pattern": "Fish",
+      "variant": 1,
+      "code": "fish-a",
+      "difficulty": "Normal",
+      "pieces": 11,
+      "openings": 5
+    },
+    {
+      "level": 64,
+      "pattern": "Fish",
+      "variant": 2,
+      "code": "fish-b",
+      "difficulty": "Hard",
+      "pieces": 14,
+      "openings": 8
+    },
+    {
+      "level": 65,
+      "pattern": "Fish",
+      "variant": 3,
+      "code": "fish-c",
+      "difficulty": "Normal",
+      "pieces": 11,
+      "openings": 5
+    },
+    {
+      "level": 66,
+      "pattern": "Fish",
+      "variant": 4,
+      "code": "fish-d",
+      "difficulty": "Hard",
+      "pieces": 14,
+      "openings": 8
+    },
+    {
+      "level": 67,
+      "pattern": "Shield",
+      "variant": 1,
+      "code": "shield-a",
+      "difficulty": "Hard",
+      "pieces": 16,
+      "openings": 7
+    },
+    {
+      "level": 68,
+      "pattern": "Shield",
+      "variant": 2,
+      "code": "shield-b",
+      "difficulty": "Hard",
+      "pieces": 16,
+      "openings": 9
+    },
+    {
+      "level": 69,
+      "pattern": "Shield",
+      "variant": 3,
+      "code": "shield-c",
+      "difficulty": "Hard",
+      "pieces": 16,
+      "openings": 7
+    },
+    {
+      "level": 70,
+      "pattern": "Shield",
+      "variant": 4,
+      "code": "shield-d",
+      "difficulty": "Hard",
+      "pieces": 16,
+      "openings": 9
+    },
+    {
+      "level": 71,
+      "pattern": "Crown",
+      "variant": 1,
+      "code": "crown-a",
+      "difficulty": "Normal",
+      "pieces": 13,
+      "openings": 7
+    },
+    {
+      "level": 72,
+      "pattern": "Crown",
+      "variant": 2,
+      "code": "crown-b",
+      "difficulty": "Hard",
+      "pieces": 14,
+      "openings": 9
+    },
+    {
+      "level": 73,
+      "pattern": "Crown",
+      "variant": 3,
+      "code": "crown-c",
+      "difficulty": "Normal",
+      "pieces": 13,
+      "openings": 7
+    },
+    {
+      "level": 74,
+      "pattern": "Crown",
+      "variant": 4,
+      "code": "crown-d",
+      "difficulty": "Hard",
+      "pieces": 14,
+      "openings": 9
+    },
+    {
+      "level": 75,
+      "pattern": "Hourglass",
+      "variant": 1,
+      "code": "hourglass-a",
+      "difficulty": "Hard",
+      "pieces": 16,
+      "openings": 8
+    },
+    {
+      "level": 76,
+      "pattern": "Hourglass",
+      "variant": 2,
+      "code": "hourglass-b",
+      "difficulty": "Hard",
+      "pieces": 15,
+      "openings": 7
+    },
+    {
+      "level": 77,
+      "pattern": "Hourglass",
+      "variant": 3,
+      "code": "hourglass-c",
+      "difficulty": "Hard",
+      "pieces": 16,
+      "openings": 8
+    },
+    {
+      "level": 78,
+      "pattern": "Hourglass",
+      "variant": 4,
+      "code": "hourglass-d",
+      "difficulty": "Hard",
+      "pieces": 15,
+      "openings": 7
+    },
+    {
+      "level": 79,
+      "pattern": "Flame",
+      "variant": 1,
+      "code": "flame-a",
+      "difficulty": "Normal",
+      "pieces": 11,
+      "openings": 7
+    },
+    {
+      "level": 80,
+      "pattern": "Flame",
+      "variant": 2,
+      "code": "flame-b",
+      "difficulty": "Normal",
+      "pieces": 11,
+      "openings": 7
+    },
+    {
+      "level": 81,
+      "pattern": "Flame",
+      "variant": 3,
+      "code": "flame-c",
+      "difficulty": "Normal",
+      "pieces": 11,
+      "openings": 7
+    },
+    {
+      "level": 82,
+      "pattern": "Flame",
+      "variant": 4,
+      "code": "flame-d",
+      "difficulty": "Normal",
+      "pieces": 11,
+      "openings": 7
+    },
+    {
+      "level": 83,
+      "pattern": "Gem",
+      "variant": 1,
+      "code": "gem-a",
+      "difficulty": "Hard",
+      "pieces": 16,
+      "openings": 8
+    },
+    {
+      "level": 84,
+      "pattern": "Gem",
+      "variant": 2,
+      "code": "gem-b",
+      "difficulty": "Hard",
+      "pieces": 14,
+      "openings": 9
+    },
+    {
+      "level": 85,
+      "pattern": "Gem",
+      "variant": 3,
+      "code": "gem-c",
+      "difficulty": "Hard",
+      "pieces": 16,
+      "openings": 8
+    },
+    {
+      "level": 86,
+      "pattern": "Gem",
+      "variant": 4,
+      "code": "gem-d",
+      "difficulty": "Hard",
+      "pieces": 14,
+      "openings": 9
+    },
+    {
+      "level": 87,
+      "pattern": "Key",
+      "variant": 1,
+      "code": "key-a",
+      "difficulty": "Hard",
+      "pieces": 15,
+      "openings": 8
+    },
+    {
+      "level": 88,
+      "pattern": "Key",
+      "variant": 2,
+      "code": "key-b",
+      "difficulty": "Normal",
+      "pieces": 11,
+      "openings": 8
+    },
+    {
+      "level": 89,
+      "pattern": "Key",
+      "variant": 3,
+      "code": "key-c",
+      "difficulty": "Hard",
+      "pieces": 15,
+      "openings": 8
+    },
+    {
+      "level": 90,
+      "pattern": "Key",
+      "variant": 4,
+      "code": "key-d",
+      "difficulty": "Normal",
+      "pieces": 11,
+      "openings": 8
+    },
+    {
+      "level": 91,
+      "pattern": "Butterfly",
+      "variant": 1,
+      "code": "butterfly-a",
+      "difficulty": "Hard",
+      "pieces": 17,
+      "openings": 9
+    },
+    {
+      "level": 92,
+      "pattern": "Butterfly",
+      "variant": 2,
+      "code": "butterfly-b",
+      "difficulty": "Hard",
+      "pieces": 17,
+      "openings": 9
+    },
+    {
+      "level": 93,
+      "pattern": "Butterfly",
+      "variant": 3,
+      "code": "butterfly-c",
+      "difficulty": "Hard",
+      "pieces": 17,
+      "openings": 9
+    },
+    {
+      "level": 94,
+      "pattern": "Butterfly",
+      "variant": 4,
+      "code": "butterfly-d",
+      "difficulty": "Hard",
+      "pieces": 17,
+      "openings": 9
+    },
+    {
+      "level": 95,
+      "pattern": "Infinity",
+      "variant": 1,
+      "code": "infinity-a",
+      "difficulty": "Hard",
+      "pieces": 16,
+      "openings": 6
+    },
+    {
+      "level": 96,
+      "pattern": "Infinity",
+      "variant": 2,
+      "code": "infinity-b",
+      "difficulty": "Hard",
+      "pieces": 16,
+      "openings": 9
+    },
+    {
+      "level": 97,
+      "pattern": "Infinity",
+      "variant": 3,
+      "code": "infinity-c",
+      "difficulty": "Hard",
+      "pieces": 16,
+      "openings": 6
+    },
+    {
+      "level": 98,
+      "pattern": "Infinity",
+      "variant": 4,
+      "code": "infinity-d",
+      "difficulty": "Hard",
+      "pieces": 16,
+      "openings": 9
+    },
+    {
+      "level": 99,
+      "pattern": "Spiral",
+      "variant": 1,
+      "code": "spiral-a",
+      "difficulty": "Easy",
+      "pieces": 7,
+      "openings": 4
+    },
+    {
+      "level": 100,
+      "pattern": "Spiral",
+      "variant": 2,
+      "code": "spiral-b",
+      "difficulty": "Easy",
+      "pieces": 5,
+      "openings": 3
+    },
+    {
+      "level": 101,
+      "pattern": "Spiral",
+      "variant": 3,
+      "code": "spiral-c",
+      "difficulty": "Easy",
+      "pieces": 7,
+      "openings": 4
+    },
+    {
+      "level": 102,
+      "pattern": "Spiral",
+      "variant": 4,
+      "code": "spiral-d",
+      "difficulty": "Easy",
+      "pieces": 5,
+      "openings": 3
+    },
+    {
+      "level": 103,
+      "pattern": "Maze",
+      "variant": 1,
+      "code": "maze-a",
+      "difficulty": "Easy",
+      "pieces": 8,
+      "openings": 3
+    },
+    {
+      "level": 104,
+      "pattern": "Maze",
+      "variant": 2,
+      "code": "maze-b",
+      "difficulty": "Easy",
+      "pieces": 7,
+      "openings": 5
+    },
+    {
+      "level": 105,
+      "pattern": "Maze",
+      "variant": 3,
+      "code": "maze-c",
+      "difficulty": "Easy",
+      "pieces": 8,
+      "openings": 3
+    },
+    {
+      "level": 106,
+      "pattern": "Maze",
+      "variant": 4,
+      "code": "maze-d",
+      "difficulty": "Easy",
+      "pieces": 7,
+      "openings": 5
+    },
+    {
+      "level": 107,
+      "pattern": "Cross",
+      "variant": 1,
+      "code": "cross-a",
+      "difficulty": "Hard",
+      "pieces": 15,
+      "openings": 9
+    },
+    {
+      "level": 108,
+      "pattern": "Cross",
+      "variant": 2,
+      "code": "cross-b",
+      "difficulty": "Hard",
+      "pieces": 15,
+      "openings": 9
+    },
+    {
+      "level": 109,
+      "pattern": "Cross",
+      "variant": 3,
+      "code": "cross-c",
+      "difficulty": "Hard",
+      "pieces": 15,
+      "openings": 9
+    },
+    {
+      "level": 110,
+      "pattern": "Cross",
+      "variant": 4,
+      "code": "cross-d",
+      "difficulty": "Hard",
+      "pieces": 15,
+      "openings": 9
+    }
+  ]
+}
