@@ -746,7 +746,7 @@
       "gallery": "Objects & Adventure",
       "difficulty": "Normal",
       "pieces": 6,
-      "openings": 3,
+      "openings": 2,
       "cells": 21,
       "structural_score": 8.67
     },
@@ -758,7 +758,7 @@
       "gallery": "Everyday Signals",
       "difficulty": "Hard",
       "pieces": 10,
-      "openings": 7,
+      "openings": 3,
       "cells": 37,
       "structural_score": 12.06
     },
@@ -770,7 +770,7 @@
       "gallery": "Everyday Signals",
       "difficulty": "Normal",
       "pieces": 9,
-      "openings": 6,
+      "openings": 3,
       "cells": 28,
       "structural_score": 10.56
     },
@@ -794,7 +794,7 @@
       "gallery": "Everyday Signals",
       "difficulty": "Normal",
       "pieces": 7,
-      "openings": 4,
+      "openings": 2,
       "cells": 30,
       "structural_score": 8.67
     },
@@ -806,7 +806,7 @@
       "gallery": "Everyday Signals",
       "difficulty": "Easy",
       "pieces": 6,
-      "openings": 4,
+      "openings": 1,
       "cells": 24,
       "structural_score": 7.33
     },
@@ -818,7 +818,7 @@
       "gallery": "Everyday Signals",
       "difficulty": "Hard",
       "pieces": 18,
-      "openings": 17,
+      "openings": 9,
       "cells": 72,
       "structural_score": 22
     },
@@ -842,7 +842,7 @@
       "gallery": "Everyday Signals",
       "difficulty": "Normal",
       "pieces": 9,
-      "openings": 8,
+      "openings": 4,
       "cells": 29,
       "structural_score": 10.61
     },
