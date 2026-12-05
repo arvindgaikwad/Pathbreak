@@ -866,7 +866,7 @@
       "gallery": "Everyday Signals",
       "difficulty": "Normal",
       "pieces": 9,
-      "openings": 6,
+      "openings": 2,
       "cells": 29,
       "structural_score": 10.61
     },
@@ -878,7 +878,7 @@
       "gallery": "Everyday Signals",
       "difficulty": "Normal",
       "pieces": 8,
-      "openings": 6,
+      "openings": 1,
       "cells": 26,
       "structural_score": 9.44
     },
@@ -890,7 +890,7 @@
       "gallery": "Everyday Signals",
       "difficulty": "Normal",
       "pieces": 8,
-      "openings": 4,
+      "openings": 3,
       "cells": 36,
       "structural_score": 10
     },
@@ -902,7 +902,7 @@
       "gallery": "Everyday Signals",
       "difficulty": "Normal",
       "pieces": 10,
-      "openings": 7,
+      "openings": 5,
       "cells": 33,
       "structural_score": 11.83
     },
@@ -914,7 +914,7 @@
       "gallery": "Everyday Signals",
       "difficulty": "Hard",
       "pieces": 10,
-      "openings": 7,
+      "openings": 4,
       "cells": 36,
       "structural_score": 12
     },
@@ -926,7 +926,7 @@
       "gallery": "Everyday Signals",
       "difficulty": "Normal",
       "pieces": 7,
-      "openings": 2,
+      "openings": 1,
       "cells": 28,
       "structural_score": 11.56
     },
@@ -938,7 +938,7 @@
       "gallery": "Everyday Signals",
       "difficulty": "Hard",
       "pieces": 11,
-      "openings": 5,
+      "openings": 1,
       "cells": 35,
       "structural_score": 12.94
     },
@@ -962,7 +962,7 @@
       "gallery": "Everyday Signals",
       "difficulty": "Hard",
       "pieces": 11,
-      "openings": 8,
+      "openings": 6,
       "cells": 35,
       "structural_score": 12.94
     },
@@ -974,7 +974,7 @@
       "gallery": "Everyday Signals",
       "difficulty": "Normal",
       "pieces": 7,
-      "openings": 4,
+      "openings": 3,
       "cells": 24,
       "structural_score": 8.33
     },
