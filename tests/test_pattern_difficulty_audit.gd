@@ -83,4 +83,5 @@ func _level_pattern_name(level_number: int) -> String:
 	var parsed = JSON.parse_string(file.get_as_text())
 	if not parsed is Dictionary:
 		return "Unknown"
-	return str((parsed as Dictionary).get("pattern", "Unknown"))
+	var data: Dictionary = parsed
+	return str(data.get("pattern", "Unknown"))
