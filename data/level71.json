@@ -1,0 +1,151 @@
+{
+  "level_id": 71,
+  "width": 9,
+  "height": 9,
+  "difficulty": "Normal",
+  "lives": 3,
+  "pattern": "Kite",
+  "pattern_code": "kite",
+  "pattern_category": "Objects",
+  "pattern_gallery": "Objects & Adventure",
+  "pieces": [
+    {
+      "cells": [
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "direction": [
+        0,
+        -1
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          4
+        ]
+      ],
+      "direction": [
+        1,
+        0
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "direction": [
+        0,
+        -1
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "direction": [
+        1,
+        0
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "direction": [
+        0,
+        -1
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          3,
+          8
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "direction": [
+        0,
+        -1
+      ],
+      "head_endpoint": "end"
+    }
+  ]
+}

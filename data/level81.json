@@ -1,0 +1,210 @@
+{
+  "level_id": 81,
+  "width": 9,
+  "height": 9,
+  "difficulty": "Normal",
+  "lives": 3,
+  "pattern": "Compass",
+  "pattern_code": "compass",
+  "pattern_category": "Tech",
+  "pattern_gallery": "Everyday Signals",
+  "pieces": [
+    {
+      "cells": [
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "direction": [
+        0,
+        1
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          6,
+          7
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "direction": [
+        -1,
+        0
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "direction": [
+        1,
+        0
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "direction": [
+        1,
+        0
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "direction": [
+        0,
+        -1
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "direction": [
+        0,
+        -1
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          6
+        ]
+      ],
+      "direction": [
+        1,
+        0
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "direction": [
+        1,
+        0
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "direction": [
+        0,
+        1
+      ],
+      "head_endpoint": "end"
+    }
+  ]
+}

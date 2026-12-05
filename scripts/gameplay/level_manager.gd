@@ -50,11 +50,8 @@ func _ready() -> void:
 
 func _load_levels() -> void:
 	level_data_list.clear()
-	for level_number in range(1, 1000):
-		var has_resource := ResourceLoader.exists("res://data/levels/level_%d.tres" % level_number)
-		var has_json := FileAccess.file_exists("res://data/level%d.json" % level_number)
-		if not has_resource and not has_json:
-			break
+	var total_levels := LevelCatalog.get_total_levels()
+	for level_number in range(1, total_levels + 1):
 		var level := _load_level_resource(level_number)
 		if level == null:
 			push_error("Stopped loading the level pack at invalid level %d." % level_number)

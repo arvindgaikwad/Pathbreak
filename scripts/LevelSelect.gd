@@ -1,6 +1,5 @@
 extends Control
 
-const TOTAL_LEVELS := 10
 const COLOR_CARD_BG := Color("#FFFFFF")
 const COLOR_CARD_LOCKED := Color("#EEF1F5")
 const COLOR_PRIMARY_TEXT := Color("#1B2538")
@@ -15,8 +14,13 @@ const COLOR_STAR := Color("#F5A623")
 @onready var progress_card: PanelContainer = $UI/ProgressMargin/ProgressCard
 @onready var count_label: Label = $UI/ProgressMargin/ProgressCard/Margin/HBox/VBox/CountLabel
 @onready var percent_label: Label = $UI/ProgressMargin/ProgressCard/Margin/HBox/PercentLabel
+@onready var world_label: Label = $UI/WorldTitleMargin/WorldLabel
+
+var total_levels: int = 1
 
 func _ready() -> void:
+	total_levels = maxi(LevelCatalog.get_total_levels(), 1)
+	world_label.text = "Pathbreak Journey · %d Levels" % total_levels
 	_apply_progress_card_style()
 	_apply_back_button_style()
 	back_btn.pressed.connect(_on_back_pressed)
@@ -65,12 +69,12 @@ func _on_back_pressed() -> void:
 
 func _update_progress() -> void:
 	var completed := 0
-	for stars in SaveManager.level_stars.values():
-		if int(stars) > 0:
+	for level_index in range(total_levels):
+		if int(SaveManager.level_stars.get(str(level_index), 0)) > 0:
 			completed += 1
-	var unlocked := mini(SaveManager.max_level_unlocked + 1, TOTAL_LEVELS)
+	var unlocked := mini(SaveManager.max_level_unlocked + 1, total_levels)
 	count_label.text = "%d cleared  ·  %d unlocked" % [completed, unlocked]
-	var percentage := int(round((float(completed) / float(TOTAL_LEVELS)) * 100.0))
+	var percentage := int(round((float(completed) / float(total_levels)) * 100.0))
 	percent_label.text = "%d%%" % percentage
 
 func _configure_grid_columns() -> void:
@@ -81,8 +85,8 @@ func _build_grid() -> void:
 	for child in grid.get_children():
 		child.queue_free()
 
-	var max_unlocked := SaveManager.max_level_unlocked
-	for level_index in range(TOTAL_LEVELS):
+	var max_unlocked := clampi(SaveManager.max_level_unlocked, 0, total_levels - 1)
+	for level_index in range(total_levels):
 		grid.add_child(_make_level_card(level_index, level_index <= max_unlocked))
 
 func _make_level_card(level_index: int, unlocked: bool) -> Control:
