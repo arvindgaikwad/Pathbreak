@@ -457,14 +457,22 @@ func _show_metrics(report: Dictionary) -> void:
 	var solution_text := str(report["solution_count"])
 	if bool(report["solution_count_capped"]):
 		solution_text += "+"
+	var piece_count := int(report["piece_count"])
+	var opening_count := int(report["opening_move_count"])
+	var blocked_at_start := maxi(piece_count - opening_count, 0)
+	var opening_ratio := 0.0
+	if piece_count > 0:
+		opening_ratio = float(opening_count) / float(piece_count)
 	metrics_label.text = (
-		"Pieces %d | Open %d | Solutions %s\nForced states %d | Branch states %d | Forced chain %d" % [
-			int(report["piece_count"]),
-			int(report["opening_move_count"]),
+		"Pieces %d | Open %d | Blocked %d | Solutions %s\nForced states %d | Branch states %d | Forced chain %d\nOpening ratio %.0f%%" % [
+			piece_count,
+			opening_count,
+			blocked_at_start,
 			solution_text,
 			int(report["forced_state_count"]),
 			int(report["branch_state_count"]),
-			int(report["longest_forced_chain"])
+			int(report["longest_forced_chain"]),
+			opening_ratio * 100.0
 		]
 	)
 
