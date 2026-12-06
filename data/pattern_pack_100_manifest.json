@@ -355,7 +355,7 @@
       "gallery": "Creature Gallery",
       "difficulty": "Easy",
       "pieces": 11,
-      "openings": 3,
+      "openings": 6,
       "cells": 34
     },
     {
@@ -432,7 +432,7 @@
       "gallery": "Creature Gallery",
       "difficulty": "Normal",
       "pieces": 11,
-      "openings": 5,
+      "openings": 6,
       "cells": 33
     },
     {
