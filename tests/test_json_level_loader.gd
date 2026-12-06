@@ -46,9 +46,10 @@ func _decoded_level(data: Dictionary) -> PuzzleLevelData:
 func test_valid_end_endpoint() -> bool:
 	var result := _decode(_base_data())
 	var level: PuzzleLevelData = result.get("level", null)
+	var errors: PackedStringArray = result.get("errors", PackedStringArray())
 	return (
 		level != null
-		and (result.get("errors", PackedStringArray()) as PackedStringArray).is_empty()
+		and errors.is_empty()
 		and level.pieces.size() == 1
 		and level.pieces[0].exit_direction == Vector2i.RIGHT
 		and level.pieces[0].head_endpoint == PathVisualGeometry.HeadEndpoint.END
