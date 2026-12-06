@@ -1,10 +1,7 @@
 extends SceneTree
 
-const LevelManagerScript = preload("res://scripts/gameplay/level_manager.gd")
-
 func _init() -> void:
 	print("--- Running Pathbreak Full Level Pack Logic Audit ---")
-	var manager = LevelManagerScript.new()
 	var manifest := _load_pattern_manifest()
 	var manifest_by_level: Dictionary = {}
 	for entry in manifest.get("levels", []):
@@ -14,23 +11,26 @@ func _init() -> void:
 	var total_levels := LevelCatalog.get_total_levels()
 	var passed := 0
 	for level_number in range(1, total_levels + 1):
-		if _audit_level(manager, level_number, manifest_by_level):
+		if _audit_level(level_number, manifest_by_level):
 			passed += 1
 
-	manager.free()
 	print("Full level pack logic: %d/%d passed" % [passed, total_levels])
 	quit(0 if passed == total_levels else 1)
 
-func _audit_level(manager, level_number: int, manifest_by_level: Dictionary) -> bool:
+func _audit_level(level_number: int, manifest_by_level: Dictionary) -> bool:
 	var path := "res://data/level%d.json" % level_number
-	var level: PuzzleLevelData = manager._load_json_level(path, level_number)
-	if level == null:
-		push_error("Strict runtime loader rejected level %d." % level_number)
-		return false
-
-	var errors := LevelDataValidator.validate(level)
+	var result := LevelJsonLoader.load_file(
+		path,
+		level_number,
+		_fallback_difficulty(level_number)
+	)
+	var errors: PackedStringArray = result.get("errors", PackedStringArray())
 	if not errors.is_empty():
-		push_error("Level %d validation failed: %s" % [level_number, errors])
+		push_error("Strict loader rejected level %d: %s" % [level_number, errors])
+		return false
+	var level: PuzzleLevelData = result.get("level", null)
+	if level == null:
+		push_error("Strict loader returned no level for %d." % level_number)
 		return false
 
 	var openings := LevelSolver.get_initial_escapable_piece_ids(level)
@@ -77,6 +77,13 @@ func _audit_level(manager, level_number: int, manifest_by_level: Dictionary) -> 
 			return false
 
 	return true
+
+func _fallback_difficulty(level_number: int) -> String:
+	if level_number <= 3:
+		return "Easy"
+	if level_number <= 7:
+		return "Normal"
+	return "Hard"
 
 func _load_pattern_manifest() -> Dictionary:
 	var file := FileAccess.open("res://data/pattern_pack_100_manifest.json", FileAccess.READ)
