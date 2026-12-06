@@ -850,7 +850,7 @@
       "gallery": "Everyday Signals",
       "difficulty": "Normal",
       "pieces": 7,
-      "openings": 1,
+      "openings": 3,
       "cells": 28
     },
     {
@@ -883,7 +883,7 @@
       "gallery": "Everyday Signals",
       "difficulty": "Hard",
       "pieces": 14,
-      "openings": 3,
+      "openings": 4,
       "cells": 42
     },
     {
@@ -894,7 +894,7 @@
       "gallery": "Everyday Signals",
       "difficulty": "Normal",
       "pieces": 7,
-      "openings": 3,
+      "openings": 4,
       "cells": 24
     },
     {
