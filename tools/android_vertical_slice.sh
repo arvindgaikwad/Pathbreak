@@ -166,6 +166,9 @@ run_regression() {
   "$GODOT_BIN" --headless --path . --script tests/test_level_studio_preview.gd
   "$GODOT_BIN" --headless --path . --script tests/test_pattern_pack_levels.gd
   "$GODOT_BIN" --headless --path . --script tests/test_level_catalog.gd
+  "$GODOT_BIN" --headless --path . --script tests/test_json_level_loader.gd
+  "$GODOT_BIN" --headless --path . --script tests/test_production_safety.gd
+  "$GODOT_BIN" --headless --path . --script tests/test_full_level_pack_logic.gd
   "$GODOT_BIN" --headless --path . --script tests/test_pattern_difficulty_audit.gd
 }
 
