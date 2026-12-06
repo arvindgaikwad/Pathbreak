@@ -1048,7 +1048,7 @@
       "gallery": "Symbol Lab",
       "difficulty": "Hard",
       "pieces": 11,
-      "openings": 5,
+      "openings": 6,
       "cells": 37
     },
     {
@@ -1059,7 +1059,7 @@
       "gallery": "Symbol Lab",
       "difficulty": "Normal",
       "pieces": 9,
-      "openings": 3,
+      "openings": 4,
       "cells": 24
     },
     {
@@ -1092,7 +1092,7 @@
       "gallery": "Symbol Lab",
       "difficulty": "Easy",
       "pieces": 14,
-      "openings": 4,
+      "openings": 5,
       "cells": 44
     },
     {
