@@ -1,0 +1,176 @@
+{
+  "level_id": 62,
+  "width": 9,
+  "height": 9,
+  "difficulty": "Normal",
+  "lives": 3,
+  "pattern": "Boat",
+  "pattern_code": "boat",
+  "pattern_category": "Travel",
+  "pattern_gallery": "Objects & Adventure",
+  "pieces": [
+    {
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ]
+      ],
+      "direction": [
+        0,
+        1
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "direction": [
+        0,
+        1
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          6,
+          8
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          2,
+          8
+        ]
+      ],
+      "direction": [
+        -1,
+        0
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "direction": [
+        0,
+        1
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "direction": [
+        0,
+        -1
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "direction": [
+        0,
+        -1
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "direction": [
+        0,
+        -1
+      ],
+      "head_endpoint": "end"
+    }
+  ]
+}

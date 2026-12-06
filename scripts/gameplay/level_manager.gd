@@ -50,11 +50,8 @@ func _ready() -> void:
 
 func _load_levels() -> void:
 	level_data_list.clear()
-	for level_number in range(1, 1000):
-		var has_resource := ResourceLoader.exists("res://data/levels/level_%d.tres" % level_number)
-		var has_json := FileAccess.file_exists("res://data/level%d.json" % level_number)
-		if not has_resource and not has_json:
-			break
+	var total_levels := LevelCatalog.get_total_levels()
+	for level_number in range(1, total_levels + 1):
 		var level := _load_level_resource(level_number)
 		if level == null:
 			push_error("Stopped loading the level pack at invalid level %d." % level_number)
@@ -79,42 +76,15 @@ func _load_level_resource(level_number: int) -> PuzzleLevelData:
 	return null
 
 func _load_json_level(json_path: String, level_number: int) -> PuzzleLevelData:
-	var file := FileAccess.open(json_path, FileAccess.READ)
-	if file == null:
-		push_warning("Could not open level definition: %s" % json_path)
-		return null
-
-	var parsed = JSON.parse_string(file.get_as_text())
-	if not parsed is Dictionary:
-		push_warning("Invalid level JSON: %s" % json_path)
-		return null
-
-	var data: Dictionary = parsed
-	var level := PuzzleLevelData.new()
-	level.level_id = level_number
-	level.difficulty = str(data.get("difficulty", _difficulty_for_level(level_number)))
-	level.board_size = Vector2i(int(data.get("width", 8)), int(data.get("height", 8)))
-	level.starting_lives = int(data.get("lives", 3))
-
-	var piece_id := 1
-	for raw_piece in data.get("pieces", []):
-		if not raw_piece is Dictionary:
-			continue
-		var direction_data: Array = raw_piece.get("direction", [1, 0])
-		if direction_data.size() < 2:
-			continue
-		var piece := PuzzlePieceData.create(
-			piece_id,
-			raw_piece.get("cells", []),
-			Vector2i(int(direction_data[0]), int(direction_data[1]))
-		)
-		if not piece.cells.is_empty():
-			level.pieces.append(piece)
-			piece_id += 1
-
-	if not _validate_level(level, json_path):
-		return null
-	return level
+	var result := LevelJsonLoader.load_file(
+		json_path,
+		level_number,
+		_difficulty_for_level(level_number)
+	)
+	var errors: PackedStringArray = result.get("errors", PackedStringArray())
+	for error in errors:
+		push_warning("%s: %s" % [json_path, error])
+	return result.get("level", null) as PuzzleLevelData
 
 func _validate_level(level: PuzzleLevelData, source: String) -> bool:
 	var errors := LevelDataValidator.validate(level)

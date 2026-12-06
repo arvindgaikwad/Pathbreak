@@ -1,0 +1,105 @@
+{
+  "level_id": 80,
+  "width": 9,
+  "height": 9,
+  "difficulty": "Normal",
+  "lives": 3,
+  "pattern": "Magnifier",
+  "pattern_code": "magnifier",
+  "pattern_category": "Tech",
+  "pattern_gallery": "Everyday Signals",
+  "pieces": [
+    {
+      "cells": [
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "direction": [
+        0,
+        -1
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          4,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "direction": [
+        -1,
+        0
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "direction": [
+        -1,
+        0
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "direction": [
+        0,
+        1
+      ],
+      "head_endpoint": "end"
+    }
+  ]
+}

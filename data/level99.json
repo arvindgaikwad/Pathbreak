@@ -1,0 +1,109 @@
+{
+  "level_id": 99,
+  "width": 9,
+  "height": 9,
+  "difficulty": "Easy",
+  "lives": 3,
+  "pattern": "Arrow Up",
+  "pattern_code": "arrow-up",
+  "pattern_category": "Symbols",
+  "pattern_gallery": "Symbol Lab",
+  "pieces": [
+    {
+      "cells": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "direction": [
+        0,
+        1
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ]
+      ],
+      "direction": [
+        0,
+        1
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "direction": [
+        0,
+        1
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          8
+        ]
+      ],
+      "direction": [
+        1,
+        0
+      ],
+      "head_endpoint": "end"
+    }
+  ]
+}

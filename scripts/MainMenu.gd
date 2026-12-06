@@ -3,7 +3,6 @@ extends Control
 const HowToPlayOverlayScene: PackedScene = preload("res://scenes/shared/how_to_play_overlay.tscn")
 const SettingsOverlayScene: PackedScene = preload("res://scenes/shared/settings_overlay.tscn")
 
-const TOTAL_LEVELS := 10
 const COLOR_ACCENT := Color("#3978F6")
 const COLOR_ACCENT_DARK := Color("#2F6AE2")
 const COLOR_PRIMARY := Color("#1B2538")
@@ -27,6 +26,7 @@ const COLOR_BORDER := Color("#E1E7EF")
 @onready var how_to_button: Button = $SafeMargin/Content/SecondaryRow/HowToButton
 
 var primary_level_index: int = 0
+var total_levels: int = 1
 var active_overlay: CanvasLayer = null
 var navigation_started: bool = false
 
@@ -36,6 +36,7 @@ func _ready() -> void:
 	levels_button.pressed.connect(_on_levels_pressed)
 	how_to_button.pressed.connect(_on_how_to_pressed)
 	settings_button.pressed.connect(_on_settings_pressed)
+	total_levels = maxi(LevelCatalog.get_total_levels(), 1)
 	_apply_styles()
 	_refresh_state()
 	_prepare_button_feedback()
@@ -44,49 +45,55 @@ func _ready() -> void:
 func _refresh_state() -> void:
 	var completed := _completed_level_count()
 	var total_stars := _total_stars()
-	var all_complete := completed >= TOTAL_LEVELS
+	var all_complete := completed >= total_levels
 	var new_player := completed == 0 and SaveManager.max_level_unlocked == 0
 
 	star_label.text = "★  %d" % total_stars
-	progress_bar.value = (float(completed) / float(TOTAL_LEVELS)) * 100.0
+	progress_bar.value = (float(completed) / float(total_levels)) * 100.0
 
 	if new_player:
 		primary_level_index = 0
 		chapter_label.text = "CHAPTER 1 · FIRST PATHS"
 		level_label.text = "Begin with one clear route"
-		progress_label.text = "0 / %d" % TOTAL_LEVELS
+		progress_label.text = "0 / %d" % total_levels
 		primary_button.text = "Start Level 1"
 		board_prompt.text = "TAP THE BOARD TO START"
 	elif all_complete:
-		primary_level_index = TOTAL_LEVELS - 1
-		chapter_label.text = "CHAPTER 1 COMPLETE"
+		primary_level_index = total_levels - 1
+		chapter_label.text = "ALL LEVELS COMPLETE"
 		level_label.text = "Every path cleared"
-		progress_label.text = "%d / %d" % [TOTAL_LEVELS, TOTAL_LEVELS]
-		primary_button.text = "Replay Level %d" % TOTAL_LEVELS
-		board_prompt.text = "TAP TO REPLAY · LEVEL %d" % TOTAL_LEVELS
+		progress_label.text = "%d / %d" % [total_levels, total_levels]
+		primary_button.text = "Replay Level %d" % total_levels
+		board_prompt.text = "TAP TO REPLAY · LEVEL %d" % total_levels
 	else:
 		primary_level_index = _get_recommended_level_index()
-		chapter_label.text = "CHAPTER 1 · FIRST PATHS"
+		chapter_label.text = _chapter_label_for_level(primary_level_index)
 		level_label.text = "Level %d" % (primary_level_index + 1)
-		progress_label.text = "%d / %d cleared" % [completed, TOTAL_LEVELS]
+		progress_label.text = "%d / %d cleared" % [completed, total_levels]
 		primary_button.text = "Continue · Level %d" % (primary_level_index + 1)
 		board_prompt.text = "TAP TO CONTINUE · LEVEL %d" % (primary_level_index + 1)
 
+func _chapter_label_for_level(level_index: int) -> String:
+	if level_index < 10:
+		return "CHAPTER 1 · FIRST PATHS"
+	var pattern_count := LevelCatalog.get_pattern_level_count()
+	return "PATTERN GALLERY · %d PATTERNS" % pattern_count
+
 func _completed_level_count() -> int:
 	var completed := 0
-	for level_index in range(TOTAL_LEVELS):
+	for level_index in range(total_levels):
 		if int(SaveManager.level_stars.get(str(level_index), 0)) > 0:
 			completed += 1
 	return completed
 
 func _total_stars() -> int:
 	var total := 0
-	for value in SaveManager.level_stars.values():
-		total += maxi(int(value), 0)
+	for level_index in range(total_levels):
+		total += maxi(int(SaveManager.level_stars.get(str(level_index), 0)), 0)
 	return total
 
 func _get_recommended_level_index() -> int:
-	var max_available := clampi(SaveManager.max_level_unlocked, 0, TOTAL_LEVELS - 1)
+	var max_available := clampi(SaveManager.max_level_unlocked, 0, total_levels - 1)
 	for level_index in range(max_available + 1):
 		if int(SaveManager.level_stars.get(str(level_index), 0)) <= 0:
 			return level_index

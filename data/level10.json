@@ -24,7 +24,8 @@
       "direction": [
         1,
         0
-      ]
+      ],
+      "head_endpoint": "end"
     },
     {
       "cells": [
@@ -48,23 +49,25 @@
       "direction": [
         0,
         -1
-      ]
+      ],
+      "head_endpoint": "end"
     },
     {
       "cells": [
         [
-          5,
+          6,
           1
         ],
         [
-          6,
+          5,
           1
         ]
       ],
       "direction": [
-        1,
+        -1,
         0
-      ]
+      ],
+      "head_endpoint": "end"
     },
     {
       "cells": [
@@ -88,13 +91,18 @@
       "direction": [
         -1,
         0
-      ]
+      ],
+      "head_endpoint": "end"
     },
     {
       "cells": [
         [
+          6,
+          3
+        ],
+        [
           7,
-          5
+          3
         ],
         [
           7,
@@ -102,49 +110,48 @@
         ],
         [
           7,
-          3
-        ],
-        [
-          6,
-          3
-        ]
-      ],
-      "direction": [
-        -1,
-        0
-      ]
-    },
-    {
-      "cells": [
-        [
-          0,
-          6
-        ],
-        [
-          0,
-          7
+          5
         ]
       ],
       "direction": [
         0,
         1
-      ]
+      ],
+      "head_endpoint": "end"
     },
     {
       "cells": [
         [
-          3,
-          4
+          0,
+          7
         ],
         [
-          3,
-          3
+          0,
+          6
         ]
       ],
       "direction": [
         0,
         -1
-      ]
+      ],
+      "head_endpoint": "end"
+    },
+    {
+      "cells": [
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "direction": [
+        0,
+        1
+      ],
+      "head_endpoint": "end"
     },
     {
       "cells": [
@@ -160,7 +167,8 @@
       "direction": [
         1,
         0
-      ]
+      ],
+      "head_endpoint": "end"
     },
     {
       "cells": [
@@ -176,23 +184,25 @@
       "direction": [
         0,
         -1
-      ]
+      ],
+      "head_endpoint": "end"
     },
     {
       "cells": [
         [
           1,
-          2
+          1
         ],
         [
           1,
-          1
+          2
         ]
       ],
       "direction": [
         0,
-        -1
-      ]
+        1
+      ],
+      "head_endpoint": "end"
     },
     {
       "cells": [
@@ -212,7 +222,8 @@
       "direction": [
         1,
         0
-      ]
+      ],
+      "head_endpoint": "end"
     },
     {
       "cells": [
@@ -236,7 +247,8 @@
       "direction": [
         1,
         0
-      ]
+      ],
+      "head_endpoint": "end"
     },
     {
       "cells": [
@@ -252,7 +264,8 @@
       "direction": [
         -1,
         0
-      ]
+      ],
+      "head_endpoint": "end"
     }
   ],
   "width": 8

@@ -151,19 +151,8 @@ check_device() {
 
 run_regression() {
   print_header "Godot parser and regression suite"
-  cd "$PROJECT_ROOT"
-  "$GODOT_BIN" --headless --path . --editor --quit
-  "$GODOT_BIN" --headless --path . --script tests/test_mobile_project_settings.gd
-  "$GODOT_BIN" --headless --path . --script tools/path_level_migration_preview.gd
-  "$GODOT_BIN" --headless --path . --script tests/test_path_visual_geometry.gd
-  "$GODOT_BIN" --headless --path . --script tests/test_movement_validator.gd
-  "$GODOT_BIN" --headless --path . --script tests/test_level_data_validator.gd
-  "$GODOT_BIN" --headless --path . --script tests/test_vertical_slice_levels.gd
-  "$GODOT_BIN" --headless --path . --script tests/test_satisfaction_feedback.gd
-  "$GODOT_BIN" --headless --path . --script tests/test_release_polish.gd
-  "$GODOT_BIN" --headless --path . --script tests/test_completion_finish.gd
-  "$GODOT_BIN" --headless --path . --script tests/test_level_studio_analysis.gd
-  "$GODOT_BIN" --headless --path . --script tests/test_level_studio_preview.gd
+  GODOT="$GODOT_BIN" bash "$PROJECT_ROOT/tools/logic_regression.sh"
+
 }
 
 export_apk() {

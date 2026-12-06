@@ -392,15 +392,19 @@ func _set_snake_escape_progress(progress: float) -> void:
 	_set_arrowhead_geometry(head_anchor, direction, snake_head_length)
 
 func _animate_reduced_motion_escape() -> void:
-	var escape_distance := grid_size * 12.0
-	var final_position := position + Vector2(exit_direction) * escape_distance
+	# Reduce Motion shortens the release but must preserve the same physical path
+	# model as normal gameplay. A bent path still follows its authored body route
+	# before leaving through the head ray; it must never switch to rigid translation.
+	if not _prepare_snake_escape():
+		queue_free()
+		return
 	var tween := create_tween()
-	tween.tween_property(
-		self,
-		"position",
-		final_position,
+	tween.tween_method(
+		_set_snake_escape_progress,
+		0.0,
+		1.0,
 		REDUCE_MOTION_ESCAPE_DURATION
-	).set_trans(Tween.TRANS_QUAD).set_ease(Tween.EASE_IN)
+	).set_trans(Tween.TRANS_LINEAR)
 	tween.parallel().tween_property(
 		self,
 		"modulate:a",

@@ -9,6 +9,8 @@ func _init() -> void:
 		test_unblocked_straight_path,
 		test_blocked_straight_path,
 		test_bent_path_blocked,
+		test_bent_tail_parallel_blocker_does_not_block,
+		test_start_endpoint_uses_start_head_ray,
 		test_edge_touching_path,
 		test_self_cells_ahead,
 		test_two_blockers,
@@ -65,6 +67,43 @@ func test_bent_path_blocked() -> bool:
 	)
 	var occupancy := _build_occupancy([path, blocker])
 	return not MovementValidatorScript.can_escape(path, board_size, occupancy)
+
+func test_bent_tail_parallel_blocker_does_not_block() -> bool:
+	var board_size := Vector2i(8, 8)
+	var path := PuzzlePieceDataScript.create(
+		1,
+		[Vector2i(2, 4), Vector2i(2, 3), Vector2i(3, 3)],
+		Vector2i.RIGHT
+	)
+	var unrelated_parallel_blocker := PuzzlePieceDataScript.create(
+		2,
+		[Vector2i(5, 4), Vector2i(6, 4)],
+		Vector2i.RIGHT
+	)
+	var occupancy := _build_occupancy([path, unrelated_parallel_blocker])
+	# The body follows the authored bend. It never translates horizontally from
+	# the tail row, so a blocker at (5, 4) must not block the head ray at row 3.
+	return MovementValidatorScript.can_escape(path, board_size, occupancy)
+
+func test_start_endpoint_uses_start_head_ray() -> bool:
+	var board_size := Vector2i(6, 6)
+	var path := PuzzlePieceDataScript.create(
+		1,
+		[Vector2i(2, 2), Vector2i(3, 2)],
+		Vector2i.LEFT,
+		false
+	)
+	var blocker := PuzzlePieceDataScript.create(
+		2,
+		[Vector2i(0, 2), Vector2i(0, 3)],
+		Vector2i.DOWN
+	)
+	var occupancy := _build_occupancy([path, blocker])
+	if MovementValidatorScript.can_escape(path, board_size, occupancy):
+		return false
+	for cell in blocker.cells:
+		occupancy.erase(cell)
+	return MovementValidatorScript.can_escape(path, board_size, occupancy)
 
 func test_edge_touching_path() -> bool:
 	var board_size := Vector2i(8, 8)

@@ -71,14 +71,14 @@ func test_level_4_opens_two_meaningful_chains() -> bool:
 		return false
 	var openings := LevelSolverScript.get_initial_escapable_piece_ids(level)
 	var after_first := _escapable_ids_after_removing(level, [1])
-	var after_second := _escapable_ids_after_removing(level, [5])
+	var after_second := _escapable_ids_after_removing(level, [2])
 	return (
 		level.pieces.size() == 9
-		and openings == [1, 5]
+		and openings == [1, 2]
 		and LevelSolverScript.count_solutions(level, 100) == 15
 		and _count_bent_pieces(level) >= 4
-		and after_first == [4, 5]
-		and after_second == [1, 7]
+		and after_first == [2, 4]
+		and after_second == [1]
 	)
 
 func test_level_5_uses_a_staged_dependency_chain() -> bool:
@@ -105,7 +105,7 @@ func test_level_5_uses_a_staged_dependency_chain() -> bool:
 
 	return (
 		level.pieces.size() == 10
-		and LevelSolverScript.count_solutions(level, 100) == 10
+		and LevelSolverScript.count_solutions(level, 100) == 15
 		and _count_bent_pieces(level) >= 4
 	)
 
@@ -127,7 +127,7 @@ func test_opening_move_curve() -> bool:
 	return true
 
 func test_solution_sequence_counts() -> bool:
-	var expected_counts: Array[int] = [2, 1, 12, 15, 10]
+	var expected_counts: Array[int] = [2, 1, 12, 15, 15]
 	if levels.size() != expected_counts.size():
 		return false
 	for level_index in range(levels.size()):

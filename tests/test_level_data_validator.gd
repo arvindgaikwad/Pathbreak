@@ -12,6 +12,9 @@ func _init() -> void:
 		test_duplicate_cell,
 		test_non_adjacent_cells,
 		test_invalid_direction,
+		test_invalid_head_endpoint,
+		test_invalid_starting_lives,
+		test_invalid_difficulty,
 		test_duplicate_piece_id,
 		test_out_of_bounds_cell,
 		test_occupancy_build
@@ -57,6 +60,21 @@ func test_non_adjacent_cells() -> bool:
 func test_invalid_direction() -> bool:
 	var level := _make_level()
 	level.pieces[0].exit_direction = Vector2i(1, 1)
+	return not LevelDataValidatorScript.is_valid(level)
+
+func test_invalid_head_endpoint() -> bool:
+	var level := _make_level()
+	level.pieces[0].head_endpoint = 99
+	return not LevelDataValidatorScript.is_valid(level)
+
+func test_invalid_starting_lives() -> bool:
+	var level := _make_level()
+	level.starting_lives = 0
+	return not LevelDataValidatorScript.is_valid(level)
+
+func test_invalid_difficulty() -> bool:
+	var level := _make_level()
+	level.difficulty = "Impossible"
 	return not LevelDataValidatorScript.is_valid(level)
 
 func test_duplicate_piece_id() -> bool:
