@@ -25,6 +25,9 @@ func _init() -> void:
 	if not manager_source.contains("LevelCatalog.get_total_levels()"):
 		push_error("Gameplay level loader is not using the shared LevelCatalog.")
 		passed = false
+	if not manager_source.contains("LevelJsonLoader.load_file("):
+		push_error("Gameplay level loader is not using the shared strict LevelJsonLoader.")
+		passed = false
 
 	print("Production safety: %s" % ("PASS" if passed else "FAIL"))
 	quit(0 if passed else 1)
