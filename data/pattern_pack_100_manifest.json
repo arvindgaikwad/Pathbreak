@@ -135,7 +135,7 @@
       "gallery": "Living World",
       "difficulty": "Normal",
       "pieces": 6,
-      "openings": 2,
+      "openings": 3,
       "cells": 18
     },
     {
@@ -179,7 +179,7 @@
       "gallery": "Living World",
       "difficulty": "Hard",
       "pieces": 12,
-      "openings": 3,
+      "openings": 5,
       "cells": 36
     },
     {
@@ -201,7 +201,7 @@
       "gallery": "Living World",
       "difficulty": "Easy",
       "pieces": 6,
-      "openings": 3,
+      "openings": 2,
       "cells": 20
     },
     {
@@ -212,7 +212,7 @@
       "gallery": "Living World",
       "difficulty": "Easy",
       "pieces": 8,
-      "openings": 3,
+      "openings": 4,
       "cells": 30
     },
     {
