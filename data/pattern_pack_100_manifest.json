@@ -35,7 +35,7 @@
       "category": "Nature",
       "gallery": "Living World",
       "difficulty": "Easy",
-      "pieces": 6,
+      "pieces": 7,
       "openings": 3,
       "cells": 21
     },
@@ -47,7 +47,7 @@
       "gallery": "Living World",
       "difficulty": "Hard",
       "pieces": 11,
-      "openings": 4,
+      "openings": 6,
       "cells": 34
     },
     {
@@ -69,7 +69,7 @@
       "gallery": "Living World",
       "difficulty": "Easy",
       "pieces": 6,
-      "openings": 2,
+      "openings": 3,
       "cells": 22
     },
     {
@@ -113,7 +113,7 @@
       "gallery": "Living World",
       "difficulty": "Normal",
       "pieces": 11,
-      "openings": 2,
+      "openings": 3,
       "cells": 34
     },
     {
