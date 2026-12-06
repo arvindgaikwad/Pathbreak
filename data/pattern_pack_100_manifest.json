@@ -905,7 +905,7 @@
       "gallery": "Everyday Signals",
       "difficulty": "Hard",
       "pieces": 10,
-      "openings": 2,
+      "openings": 6,
       "cells": 38
     },
     {
@@ -982,7 +982,7 @@
       "gallery": "Symbol Lab",
       "difficulty": "Hard",
       "pieces": 12,
-      "openings": 2,
+      "openings": 3,
       "cells": 41
     },
     {
