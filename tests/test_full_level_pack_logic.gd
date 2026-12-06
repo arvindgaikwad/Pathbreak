@@ -21,7 +21,7 @@ func _init() -> void:
 	print("Full level pack logic: %d/%d passed" % [passed, total_levels])
 	quit(0 if passed == total_levels else 1)
 
-func _audit_level(manager: Control, level_number: int, manifest_by_level: Dictionary) -> bool:
+func _audit_level(manager, level_number: int, manifest_by_level: Dictionary) -> bool:
 	var path := "res://data/level%d.json" % level_number
 	var level: PuzzleLevelData = manager._load_json_level(path, level_number)
 	if level == null:
