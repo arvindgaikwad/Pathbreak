@@ -12,16 +12,16 @@
     {
       "cells": [
         [
-          4,
+          5,
           8
         ],
         [
-          5,
+          4,
           8
         ]
       ],
       "direction": [
-        1,
+        -1,
         0
       ],
       "head_endpoint": "end"
