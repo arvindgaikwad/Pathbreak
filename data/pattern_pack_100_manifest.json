@@ -586,7 +586,7 @@
       "gallery": "Objects & Adventure",
       "difficulty": "Normal",
       "pieces": 7,
-      "openings": 3,
+      "openings": 4,
       "cells": 25
     },
     {
@@ -619,7 +619,7 @@
       "gallery": "Objects & Adventure",
       "difficulty": "Normal",
       "pieces": 7,
-      "openings": 3,
+      "openings": 4,
       "cells": 26
     },
     {
@@ -652,7 +652,7 @@
       "gallery": "Objects & Adventure",
       "difficulty": "Easy",
       "pieces": 6,
-      "openings": 2,
+      "openings": 3,
       "cells": 17
     },
     {
@@ -674,7 +674,7 @@
       "gallery": "Objects & Adventure",
       "difficulty": "Normal",
       "pieces": 8,
-      "openings": 3,
+      "openings": 4,
       "cells": 21
     },
     {
