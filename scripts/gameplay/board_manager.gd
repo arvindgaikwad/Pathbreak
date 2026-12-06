@@ -141,7 +141,8 @@ func can_piece_escape(piece: PuzzlePiece) -> bool:
 		piece.cells,
 		piece.exit_direction,
 		board_size,
-		occupancy
+		occupancy,
+		piece.head_endpoint
 	)
 
 func get_escapable_piece_ids() -> PackedInt32Array:
