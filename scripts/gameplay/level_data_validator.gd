@@ -35,6 +35,12 @@ static func validate(level: PuzzleLevelData) -> PackedStringArray:
 			errors.append("Duplicate piece id %d." % piece.piece_id)
 		piece_ids[piece.piece_id] = true
 
+		if (
+			piece.head_endpoint != PathVisualGeometry.HeadEndpoint.START
+			and piece.head_endpoint != PathVisualGeometry.HeadEndpoint.END
+		):
+			errors.append("Piece %d has an invalid head endpoint." % piece.piece_id)
+
 		var path_errors := PathVisualGeometryScript.validate_ordered_cells(piece.cells)
 		for path_error in path_errors:
 			errors.append("Piece %d: %s" % [piece.piece_id, path_error])
