@@ -87,27 +87,84 @@ func _load_json_level(json_path: String, level_number: int) -> PuzzleLevelData:
 		return null
 
 	var data: Dictionary = parsed
+	if data.has("level_id") and int(data["level_id"]) != level_number:
+		push_warning(
+			"Level id mismatch in %s: declared %d, expected %d." % [
+				json_path,
+				int(data["level_id"]),
+				level_number
+			]
+		)
+		return null
+	if not data.has("width") or not data.has("height") or not data.has("pieces"):
+		push_warning("Level JSON is missing width, height, or pieces: %s" % json_path)
+		return null
+	if not data["pieces"] is Array:
+		push_warning("Level pieces must be an array: %s" % json_path)
+		return null
+
 	var level := PuzzleLevelData.new()
 	level.level_id = level_number
 	level.difficulty = str(data.get("difficulty", _difficulty_for_level(level_number)))
-	level.board_size = Vector2i(int(data.get("width", 8)), int(data.get("height", 8)))
+	if level.difficulty not in ["Easy", "Normal", "Hard"]:
+		push_warning("Invalid difficulty in %s: %s" % [json_path, level.difficulty])
+		return null
+	level.board_size = Vector2i(int(data["width"]), int(data["height"]))
 	level.starting_lives = int(data.get("lives", 3))
 
 	var piece_id := 1
-	for raw_piece in data.get("pieces", []):
+	for raw_piece in data["pieces"]:
 		if not raw_piece is Dictionary:
-			continue
-		var direction_data: Array = raw_piece.get("direction", [1, 0])
+			push_warning("Level %d contains a non-dictionary piece." % level_number)
+			return null
+		var piece_data: Dictionary = raw_piece
+		if not piece_data.has("cells") or not piece_data["cells"] is Array:
+			push_warning("Level %d piece %d is missing cells." % [level_number, piece_id])
+			return null
+		if not piece_data.has("direction") or not piece_data["direction"] is Array:
+			push_warning("Level %d piece %d is missing direction." % [level_number, piece_id])
+			return null
+
+		var direction_data: Array = piece_data["direction"]
 		if direction_data.size() < 2:
-			continue
+			push_warning("Level %d piece %d has malformed direction." % [level_number, piece_id])
+			return null
+
+		var endpoint_name := str(piece_data.get("head_endpoint", "end")).to_lower()
+		if endpoint_name != "end" and endpoint_name != "start":
+			push_warning(
+				"Level %d piece %d has invalid head_endpoint '%s'." % [
+					level_number,
+					piece_id,
+					endpoint_name
+				]
+			)
+			return null
+
+		var stored_direction := Vector2i(int(direction_data[0]), int(direction_data[1]))
+		var raw_cells: Array = piece_data["cells"]
 		var piece := PuzzlePieceData.create(
 			piece_id,
-			raw_piece.get("cells", []),
-			Vector2i(int(direction_data[0]), int(direction_data[1]))
+			raw_cells,
+			stored_direction,
+			endpoint_name == "end"
 		)
-		if not piece.cells.is_empty():
-			level.pieces.append(piece)
-			piece_id += 1
+		if piece.cells.size() != raw_cells.size():
+			push_warning("Level %d piece %d contains malformed cells." % [level_number, piece_id])
+			return null
+		if piece.exit_direction != stored_direction:
+			push_warning(
+				"Level %d piece %d direction %s does not match ordered %s head direction %s." % [
+					level_number,
+					piece_id,
+					stored_direction,
+					endpoint_name,
+					piece.exit_direction
+				]
+			)
+			return null
+		level.pieces.append(piece)
+		piece_id += 1
 
 	if not _validate_level(level, json_path):
 		return null
