@@ -19,6 +19,10 @@ static func validate(level: PuzzleLevelData) -> PackedStringArray:
 		errors.append("Board dimensions must be positive.")
 	if level.pieces.is_empty():
 		errors.append("Level must contain at least one piece.")
+	if level.starting_lives <= 0:
+		errors.append("Starting lives must be positive.")
+	if level.difficulty not in ["Easy", "Normal", "Hard", "Test"]:
+		errors.append("Difficulty must be Easy, Normal, or Hard.")
 
 	var occupied_cells: Dictionary = {}
 	var piece_ids: Dictionary = {}
